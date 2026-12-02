@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "title": "Fondo de emergencia energético en Países Bajos: cómo solicitar ayuda para pagar la factura de energía",
+      "summary": "El Fondo de Emergencia Energético (Noodfonds Energie) de los Países Bajos abre solicitudes del 4 de enero al 7 de mayo de 2027 para hogares con dificultades para pagar su factura de energía. Pueden solicitarlo hogares con ingresos brutos de hasta el 130% del mínimo social que destinen más del 8% de sus ingresos a energía, o hasta el 200% del mínimo social si gastan el 10% o más. El fondo cubre la mitad del gasto energético que supere esos umbrales, y este año cuenta con 193 millones de euros para atender a unos 500.000 hogares. A diferencia de años anteriores, este año el fondo permanecerá abierto cuatro meses y todos los que cumplan los requisitos recibirán ayuda. También es posible solicitar la ayuda en papel, sin necesidad de DigiD, lo que facilita el acceso a quienes no disponen de identificación digital neerlandesa.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2641750",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Provincias exigen que todos los municipios cumplan con la acogida de solicitantes de asilo en Países Bajos",
+      "summary": "Las provincias de los Países Bajos advierten que los municipios que no cumplen con sus obligaciones de acogida de solicitantes de asilo bajo la Ley de Distribución (Spreidingswet) no pueden seguir evadiendo su responsabilidad. El ministro de Asilo y Migración, Bart van den Brink, tiene la facultad de intervenir y asumir las competencias de los ayuntamientos que incumplan. Actualmente, unas 17.000 personas con estatus de refugiado reconocido siguen en centros de asilo a la espera de una vivienda regular, lo que sobrecarga el sistema. Las provincias tienen la obligación legal de garantizar que los municipios alojen a estos statushouders en viviendas ordinarias. Este contexto afecta directamente a migrantes y solicitantes de asilo que esperan una resolución de su situación o una vivienda definitiva en los Países Bajos.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2641826",
+      "date": "2026-12-02"
+    },
+    {
       "title": "Países Bajos busca ampliar el alquiler de habitaciones en casas particulares para aliviar la escasez de vivienda",
       "summary": "El gobierno neerlandés quiere impulsar el llamado 'hospita verhuur', es decir, el alquiler de una habitación dentro de la propia vivienda del propietario, con el objetivo de crear hasta 100.000 cuartos disponibles, especialmente para estudiantes y personas con ingresos limitados. Para ello, se planea una reforma legal que introduciría contratos temporales y eliminaría trabas relacionadas con las hipotecas, que actualmente impiden a muchos propietarios alquilar. La ley estaba prevista para entrar en vigor el 1 de enero, pero como el Parlamento aún no ha votado, podría retrasarse hasta el 1 de julio. Para los migrantes hispanohablantes que buscan vivienda en los Países Bajos, esta modalidad puede ser una opción accesible en un mercado inmobiliario muy tensionado. Conviene estar atentos a la aprobación definitiva de esta legislación, ya que podría ampliar la oferta de habitaciones disponibles en los próximos meses.",
       "category": "trabajo",
@@ -223,22 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2638666",
       "date": "2026-11-09"
-    },
-    {
-      "title": "Países Bajos endurece reglas para trabajadores migrantes desplazados desde otros países de la UE",
-      "summary": "El gobierno neerlandés quiere imponer requisitos más estrictos a los trabajadores de fuera de la UE que llegan a los Países Bajos mediante empresas de otros países europeos, una práctica que considera una vía para eludir la normativa holandesa. A partir del 1 de julio de 2027, estos trabajadores deberán haber trabajado al menos tres meses en el país europeo por el que entraron antes de poder ser enviados a los Países Bajos, y deberán contar con un permiso de residencia válido en ese país por más tiempo del que dure su trabajo en Holanda. Además, las multas para empleadores que incumplan la legislación laboral subirán un 22% a partir de julio de 2026; por ejemplo, pagar menos del salario mínimo podrá costar hasta 12.200 euros. También está previsto que para 2028 las empresas no puedan descontar del salario mínimo el coste del alojamiento que ofrecen a sus trabajadores, y que se prohíba el uso de trabajadores de agencias de trabajo temporal (uitzendkrachten) en el sector cárnico.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2638357",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "Curazao advierte sobre posibles cortes de luz durante varios días",
-      "summary": "Las autoridades de Curazao han informado que el suministro eléctrico de la isla será inestable desde el jueves hasta el domingo. Las horas de la noche son el período de mayor riesgo para los cortes de electricidad. Residentes y migrantes que viven en la isla deben estar preparados para interrupciones en el servicio durante esos días. Se recomienda tomar precauciones, especialmente si se depende de equipos eléctricos esenciales en el hogar o el trabajo.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/11/06/curacao-moet-opnieuw-rekening-houden-met-stroomuitval/",
-      "date": "2026-11-06"
     }
   ]
 }
