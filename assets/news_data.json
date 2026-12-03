@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "title": "Curazao une ministerios para mejorar seguridad y bienestar en los barrios",
+      "summary": "Los ministerios de Justicia, Educación y Desarrollo Social de Curazao anuncian una colaboración estructural para combatir problemas sociales y criminalidad en los barrios de la isla. Esta iniciativa conjunta busca abordar de forma coordinada situaciones que afectan a residentes y comunidades locales, incluyendo a migrantes que viven en esas zonas. Para los migrantes hispanohablantes en Curazao, esta cooperación interministerial puede influir en el acceso a servicios sociales, programas de bienestar y condiciones de seguridad en sus vecindarios. Conviene estar atentos a las medidas concretas que surjan de esta alianza, ya que podrían implicar nuevos programas o requisitos relacionados con el ministerio SOAW, que gestiona asuntos laborales y de seguridad social.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/02/curacaose-ministeries-van-justitie-onderwijs-en-sociale-ontwikkeling-bundelen-krachten-voor-veiligere-wijken/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Nueva ley regula agencias de trabajo temporal en Países Bajos desde enero para proteger a migrantes",
+      "summary": "A partir del 1 de enero entra en vigor la Ley WTTA en los Países Bajos, que obliga a todas las empresas que ceden personal a terceros a obtener una autorización oficial, presentar un certificado de conducta y depositar una fianza de 100.000 euros. Las empresas autorizadas quedarán inscritas en un registro público, lo que busca hacer el mercado más transparente y combatir abusos como el subpago, el exceso de horas y las malas condiciones de vivienda que sufren muchos trabajadores migrantes. La nueva Autoridad Holandesa del Mercado de Cesión de Trabajadores (NAU) supervisará el cumplimiento y aclara que tanto empresas extranjeras como autónomos que se 'alquilen' a sí mismos deben registrarse bajo esta ley. Sin embargo, la organización FairWork advierte que siguen existiendo vías para eludir la norma, como el falso trabajo autónomo o la subcontratación a empresas extranjeras, y señala que la ley no resuelve la dependencia que surge cuando el empleador controla a la vez el trabajo y la vivienda del migrante.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2642035",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Nuevas reglas para agencias de trabajo temporal en Países Bajos desde enero",
+      "summary": "A partir del 1 de enero entran en vigor cambios importantes en la regulación de las agencias de trabajo temporal (uitzendbureaus) en los Países Bajos, con el objetivo de combatir la explotación de trabajadores migrantes y otras irregularidades del sector. Hasta ahora, cualquier empresario podía abrir una agencia de empleo temporal simplemente registrándose en la Cámara de Comercio, lo que permitió que el número de uitzendbureaus creciera de 4.000 en 1998 a unos 15.000 actualmente. Con las nuevas normas, se establece un sistema de requisitos más estrictos que las empresas deberán cumplir para operar en este mercado. Algunas empresas que no son propiamente uitzendbureaus pero quedan sujetas a la nueva ley han expresado su preocupación por la carga administrativa que esto implica.",
+      "category": "nederland",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2642036",
+      "date": "2026-12-03"
+    },
+    {
       "title": "Fondo de emergencia energético en Países Bajos: cómo solicitar ayuda para pagar la factura de energía",
       "summary": "El Fondo de Emergencia Energético (Noodfonds Energie) de los Países Bajos abre solicitudes del 4 de enero al 7 de mayo de 2027 para hogares con dificultades para pagar su factura de energía. Pueden solicitarlo hogares con ingresos brutos de hasta el 130% del mínimo social que destinen más del 8% de sus ingresos a energía, o hasta el 200% del mínimo social si gastan el 10% o más. El fondo cubre la mitad del gasto energético que supere esos umbrales, y este año cuenta con 193 millones de euros para atender a unos 500.000 hogares. A diferencia de años anteriores, este año el fondo permanecerá abierto cuatro meses y todos los que cumplan los requisitos recibirán ayuda. También es posible solicitar la ayuda en papel, sin necesidad de DigiD, lo que facilita el acceso a quienes no disponen de identificación digital neerlandesa.",
       "category": "trabajo",
@@ -215,30 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2638869",
       "date": "2026-11-10"
-    },
-    {
-      "title": "Trabajadores migrantes en los Países Bajos enfrentan incertidumbre sobre sus pensiones acumuladas en varios países",
-      "summary": "Muchas personas que han trabajado en distintos países de la UE, incluidos migrantes en los Países Bajos procedentes de Polonia, Rumanía y España, acumulan derechos de pensión en diferentes sistemas sin poder consultar fácilmente el total de sus ahorros. Un problema concreto es que miles de ex trabajadores no reclaman su pensión holandesa porque no recuerdan haberla generado o no saben cómo solicitarla; solo en el fondo ABP hay unos 18.000 beneficiarios que no cobran su dinero. Existe un proyecto europeo llamado Find Your Pension que busca centralizar esta información en una sola plataforma, pero los Países Bajos aún no están conectados a ella y no se espera que lo estén antes de 2028. Mientras tanto, quien haya cotizado en fondos de pensiones neerlandeses debe recordar por su cuenta a qué fondos perteneció y contactarlos directamente cuando se acerque su fecha de jubilación.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2638673",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "El gobierno neerlandés designa cinco nuevas zonas prioritarias para construcción acelerada de viviendas",
-      "summary": "El gabinete neerlandés ha añadido cinco nuevas ubicaciones —Assen, Best, Roosendaal, Zuidplas y la zona de Middelburg y Vlissingen— a su lista de zonas donde se impulsará la construcción urgente de viviendas, sumando un total de 31 localizaciones en todo el país. En estas cinco nuevas áreas se prevé levantar unas 25.000 viviendas antes de 2040, con apoyo directo del gobierno central para agilizar trámites de permisos y superar obstáculos burocráticos. En total, el plan nacional busca adelantar la construcción de más de 400.000 viviendas en los Países Bajos. Esta medida es relevante para migrantes que buscan vivienda, ya que la escasez habitacional es uno de los principales problemas que enfrentan al llegar al país. No se destinará financiación adicional para infraestructuras en estas zonas, ya que el gobierno considera que cuentan con buena accesibilidad.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2638700",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "Teletrabajo en Países Bajos: derechos laborales y tendencias en empresas grandes",
-      "summary": "Una encuesta entre miembros del sindicato FNV revela que casi la mitad de los trabajadores en remoto en los Países Bajos ha reorganizado su vida en torno al teletrabajo y no quiere regresar a la oficina fácilmente. Para los migrantes hispanohablantes que trabajan aquí, es importante saber que el teletrabajo está siendo reconocido cada vez más como una condición laboral: en 2026, el 38% de los nuevos convenios colectivos (cao) ya incluye acuerdos sobre trabajo híbrido. Un abogado laboralista advierte que, si un empleador ha permitido el teletrabajo durante años, el trabajador puede haber adquirido un derecho sobre esa condición, lo que significa que el empleador no puede eliminarlo unilateralmente sin justificación válida. Grandes empresas como Booking.com, ABN Amro y VodafoneZiggo han comenzado a exigir presencia en oficina dos o tres días por semana, aunque ninguna obliga al trabajo presencial completo. Los trabajadores que consideren cambiar de empleo si se les exige más presencia deben revisar lo que establece su contrato o convenio colectivo antes de tomar decisiones.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2638666",
-      "date": "2026-11-09"
     }
   ]
 }
