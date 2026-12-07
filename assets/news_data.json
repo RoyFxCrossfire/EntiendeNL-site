@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "title": "Vivir en Curazao cuesta más: el alquiler y la vivienda subieron en octubre",
+      "summary": "Según datos recientes del CBS (Oficina Central de Estadística), el costo de vida en Curazao volvió a aumentar en octubre, con la vivienda como el rubro que más encareció. Este incremento afecta directamente a quienes residen o planean mudarse a la isla, ya que el gasto en alojamiento suele ser uno de los principales para migrantes recién llegados. Las personas que están evaluando instalarse en Curazao deben considerar estos aumentos al planificar su presupuesto mensual. Quienes ya viven allí pueden verse afectados por ajustes en sus contratos de alquiler o gastos de vivienda.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/07/wonen-op-curacao-flink-duurder-in-oktober/",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Países Bajos: familias con apellidos turcos y marroquíes recibieron más controles en la ayuda para guardería, pero sin discriminación formal",
+      "summary": "Un informe encargado por el secretario de Estado de Finanzas de los Países Bajos analizó 1.400 expedientes y concluyó que no hay indicios de discriminación directa contra familias de origen turco o marroquí en la asignación de la ayuda para guardería (kinderopvangtoeslag). Sin embargo, este grupo sí fue sometido con mayor frecuencia a controles adicionales por parte del Servicio de Subsidios (Dienst Toeslagen), algo que el propio secretario califica de 'indeseable'. Entre las posibles causas se menciona que estas familias a menudo tienen ingresos variables por ser autónomos, o que les falta documentación complementaria de la guardería. A partir de 2029 está prevista una reforma del sistema que eliminará la dependencia de los ingresos en el cálculo del subsidio, lo que podría reducir los errores y los controles desiguales.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2642736",
+      "date": "2026-12-07"
+    },
+    {
       "title": "Instituciones de salud en Curazao exigen trato igualitario frente al CMC",
       "summary": "Nueve instituciones del sector de cuidados (care sector) en Curazao han manifestado públicamente su inconformidad con una decisión del gobierno local que consideran discriminatoria. Según estas organizaciones, el Curaçao Medical Center (CMC) recibe condiciones favorables que no se extienden al resto del sector de salud. Esta situación puede afectar la calidad y disponibilidad de servicios de atención para residentes y migrantes que dependen de estas instituciones. El conflicto podría derivar en cambios en la cobertura o financiamiento de servicios de salud en la isla, algo relevante para quienes cotizan al seguro social (SVB) o utilizan estos centros de atención.",
       "category": "curacao",
@@ -223,22 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2639241",
       "date": "2026-11-13"
-    },
-    {
-      "title": "La edad de jubilación en Países Bajos se mantiene en 67 años y 3 meses para 2032",
-      "summary": "La oficina de estadística de los Países Bajos (CBS) confirmó que la edad para recibir la pensión estatal (AOW) no subirá en 2032 y se quedará en 67 años y 3 meses, debido a que la esperanza de vida crece más lento de lo previsto. Hasta 2027 la edad de jubilación sigue siendo 67 años, y a partir de 2028 pasará a 67 años y 3 meses. Esto es relevante para migrantes que trabajan y cotizan en los Países Bajos, ya que la edad AOW determina cuándo pueden acceder a esta prestación. El ministro de Asuntos Sociales debe fijar formalmente esta edad con al menos cinco años de antelación, según establece la ley. Además, el gobierno descartó una propuesta que habría vinculado la edad de jubilación de forma más directa al aumento de la esperanza de vida a partir de 2033.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2639271",
-      "date": "2026-11-13"
-    },
-    {
-      "title": "Curazao amplía trámites gubernamentales disponibles en línea",
-      "summary": "Desde este lunes, los residentes de Curazao pueden solicitar en línea diversas licencias y permisos relacionados con tráfico y transporte. Esta digitalización es impulsada por los ministerios de Administración, Planificación y Servicios (BPD) y el de Tráfico y Transporte. Para los migrantes que residen en la isla, esto facilita la realización de trámites oficiales sin necesidad de acudir presencialmente a las oficinas gubernamentales. Se recomienda verificar en los portales oficiales cuáles permisos específicos ya están disponibles en línea.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/11/12/meer-overheidsdiensten-online-beschikbaar/",
-      "date": "2026-11-12"
     }
   ]
 }
