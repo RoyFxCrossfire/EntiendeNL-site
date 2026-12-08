@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Aqualectra explica por qué las facturas pueden subir tras instalar medidores inteligentes",
+      "summary": "La empresa de servicios públicos Aqualectra, que suministra agua y electricidad en Curazao, ha señalado seis posibles razones por las que algunos clientes registran facturas más altas después de la instalación de medidores inteligentes. Según la compañía, los nuevos aparatos miden el consumo de forma más precisa, lo que puede revelar un uso real mayor al que se facturaba antes. Para los migrantes y residentes en la isla, esto puede suponer un aumento inesperado en sus gastos mensuales fijos. Se recomienda revisar el consumo habitual de agua y electricidad en el hogar para identificar posibles fuentes de gasto elevado.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/08/slimme-meters-maar-hogere-rekeningen-aqualectra-noemt-zes-mogelijke-oorzaken/",
+      "date": "2026-12-08"
+    },
+    {
       "title": "Vivir en Curazao cuesta más: el alquiler y la vivienda subieron en octubre",
       "summary": "Según datos recientes del CBS (Oficina Central de Estadística), el costo de vida en Curazao volvió a aumentar en octubre, con la vivienda como el rubro que más encareció. Este incremento afecta directamente a quienes residen o planean mudarse a la isla, ya que el gasto en alojamiento suele ser uno de los principales para migrantes recién llegados. Las personas que están evaluando instalarse en Curazao deben considerar estos aumentos al planificar su presupuesto mensual. Quienes ya viven allí pueden verse afectados por ajustes en sus contratos de alquiler o gastos de vivienda.",
       "category": "curacao",
@@ -230,14 +238,6 @@
       "category": "curacao",
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/11/13/onderstandtrekkers-helpen-curacao-schoonhouden-via-nieuw-project/",
-      "date": "2026-11-13"
-    },
-    {
-      "title": "Suben las primas del seguro médico obligatorio en Países Bajos para 2026",
-      "summary": "Las aseguradoras de salud en los Países Bajos han anunciado un aumento considerable en las primas del seguro médico básico obligatorio para el próximo año. Según la aseguradora elegida, la prima mensual oscilará entre aproximadamente 165 y 177 euros, con subidas de entre 5,70 y 17,50 euros respecto al año anterior. Además del aumento en la prima mensual, el propio riesgo (eigen risico) subirá 15 euros, quedando en 400 euros anuales. El incremento se debe principalmente al mayor coste de la atención sanitaria, sueldos más altos en el sector y una demanda creciente de servicios médicos. Toda persona que resida legalmente en los Países Bajos, incluidos los migrantes, está obligada a contratar este seguro básico, por lo que conviene comparar opciones antes del 31 de diciembre para elegir la cobertura más conveniente.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2639241",
       "date": "2026-11-13"
     }
   ]
