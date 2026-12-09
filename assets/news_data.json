@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "title": "El UWV advierte que la IA ya reduce empleo en atención al cliente, finanzas y marketing en Países Bajos",
+      "summary": "El UWV, organismo oficial holandés de empleo y prestaciones, publicó su primer estudio sobre el impacto real de la inteligencia artificial en el mercado laboral neerlandés. Los sectores más afectados son atención al cliente, departamentos financieros, publicidad y marketing, así como profesiones creativas como fotografía, traducción y escritura. En estas áreas se registra un aumento en las solicitudes de prestación por desempleo o una caída en los encargos de trabajo, lo que afecta también a trabajadores autónomos (zzp'ers). El estudio señala que, aunque hay menos trabajo en esos ámbitos, en muchos otros sectores el impacto de la IA es menor de lo que se suele afirmar. Para migrantes que trabajan o buscan empleo en estos sectores en los Países Bajos, es importante conocer estas tendencias al planificar su trayectoria profesional.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2642964",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Países Bajos: trabajadores migrantes entre los miles de personas sin hogar",
+      "summary": "El número de personas sin hogar en los Países Bajos es mucho mayor de lo que se pensaba: entre 77.000 y 86.000, casi el doble de la cifra oficial anterior. Entre las causas del aumento se menciona explícitamente la situación de trabajadores migrantes que quedan en la calle cuando su empleador deja de proporcionarles alojamiento. El gobierno reconoce el problema pero no ha comprometido grandes recursos adicionales por el momento, más allá de 5 millones de euros para habilitar espacios temporales este invierno. El objetivo de erradicar el sinhogarismo en 2030, prometido en 2022, ha sido abandonado por considerarse inalcanzable. Los migrantes que dependen de su empleador para tener vivienda deben tener en cuenta este riesgo, especialmente si trabajan a través de agencias de trabajo temporal.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2643033",
+      "date": "2026-12-09"
+    },
+    {
       "title": "Aqualectra explica por qué las facturas pueden subir tras instalar medidores inteligentes",
       "summary": "La empresa de servicios públicos Aqualectra, que suministra agua y electricidad en Curazao, ha señalado seis posibles razones por las que algunos clientes registran facturas más altas después de la instalación de medidores inteligentes. Según la compañía, los nuevos aparatos miden el consumo de forma más precisa, lo que puede revelar un uso real mayor al que se facturaba antes. Para los migrantes y residentes en la isla, esto puede suponer un aumento inesperado en sus gastos mensuales fijos. Se recomienda revisar el consumo habitual de agua y electricidad en el hogar para identificar posibles fuentes de gasto elevado.",
       "category": "curacao",
@@ -223,22 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2639958",
       "date": "2026-11-18"
-    },
-    {
-      "title": "Países Bajos estudia enviar solicitantes de asilo rechazados a Ruanda, y debate sobre el teletrabajo",
-      "summary": "El gobierno neerlandés analiza la posibilidad de deportar a Ruanda a quienes hayan agotado su proceso de asilo sin obtener permiso de residencia y se nieguen a regresar a su país de origen. El plan generaría un centro de expulsión en ese país africano, aunque expertos advierten sobre posibles violaciones del derecho internacional y los derechos humanos. Por otro lado, el debate sobre el teletrabajo afecta directamente a trabajadores en los Países Bajos: varias empresas como Vodafone, ABN-AMRO y Booking.com exigen mayor presencia en la oficina. Surge la pregunta de si los empleadores pueden obligar legalmente a sus trabajadores a volver a la oficina tras años de trabajo en casa, y cuáles son los derechos del empleado en estos casos.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2639719",
-      "date": "2026-11-16"
-    },
-    {
-      "title": "Curazao lanza programa de trabajo para personas que reciben asistencia social",
-      "summary": "El Ministerio de Desarrollo Social, Trabajo y Bienestar (SOAW) de Curazao ha puesto en marcha un nuevo proyecto que permite a los beneficiarios de asistencia social (onderstand) ganar experiencia laboral participando en tareas de limpieza y mantenimiento de la isla. Este tipo de programas puede ser relevante para migrantes residentes en Curazao que dependen de ayudas sociales, ya que podrían ofrecerles una vía para integrarse al mercado laboral. Participar en iniciativas del SOAW puede influir en la situación administrativa y laboral de quienes buscan mejorar su condición de residencia. Se recomienda consultar directamente con el SOAW para conocer los requisitos de participación y si aplica a personas con distintos estatus migratorios.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/11/13/onderstandtrekkers-helpen-curacao-schoonhouden-via-nieuw-project/",
-      "date": "2026-11-13"
     }
   ]
 }
