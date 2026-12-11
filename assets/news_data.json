@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "title": "Familia en Curazao lleva siete meses sin agua ni electricidad cerca del aeropuerto",
+      "summary": "Una familia residente en las cercanías del aeropuerto de Curazao, en la zona de The Dome, lleva siete meses sin acceso a servicios básicos como agua y electricidad. El caso fue reportado por el diario Amigoe y ha generado atención pública en la isla. Esta situación pone de relieve los problemas de acceso a servicios públicos esenciales que pueden afectar a residentes y migrantes en ciertas zonas de Curazao. Quienes vivan o planeen mudarse a la isla deben tener en cuenta que el acceso a suministros básicos puede variar según la ubicación y las circunstancias del inmueble.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/11/gezin-bij-luchthaven-maandenlang-zonder-nutsvoorzieningen/",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Países Bajos plantea cambios en contratos de alquiler temporal que afectan a migrantes laborales",
+      "summary": "El gobierno neerlandés quiere volver a permitir contratos de alquiler temporales en ciertos casos, como edificios reconvertidos en viviendas y alojamientos para estudiantes. Actualmente, los contratos indefinidos son la norma desde que hace tres años se limitaron los temporales, debido a la inseguridad que generaban para los inquilinos. Sin embargo, se detectó que muchos propietarios están usando contratos de 'short stay' sin ninguna protección para el inquilino, y que los trabajadores migrantes, estudiantes y expats son los más perjudicados. La ministra de Vivienda también quiere limitar los contratos short stay a un máximo de treinta días. La propuesta de ley entrará en consulta pública a principios del próximo año, tras lo cual deberá ser debatida y aprobada por el Parlamento.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2643374",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Nuevo convenio colectivo en el transporte regional neerlandés incluye aumento salarial del 9,5%",
+      "summary": "Los miembros de los sindicatos FNV y CNV aprobaron el nuevo convenio colectivo (cao) para el transporte regional en los Países Bajos. El acuerdo tiene vigencia retroactiva desde el 1 de julio de 2026 hasta el 30 de junio de 2028, y contempla un aumento salarial del 9,5% en ese período. El convenio aplica a más de 13.000 trabajadores, principalmente conductores de autobús de empresas como Arriva, EBS y Transdev. Con esta aprobación, quedan descartadas nuevas huelgas o acciones de protesta en el sector. Los conductores de autobús en Ámsterdam y La Haya están cubiertos por un convenio distinto.",
+      "category": "nederland",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2643369",
+      "date": "2026-12-11"
+    },
+    {
       "title": "Ciberataque a Fun Miles expone datos personales de clientes en Curazao y Bonaire",
       "summary": "Un ataque cibernético contra Intersolve, proveedor neerlandés del programa de lealtad Fun Miles en Curazao y Bonaire, resultó en el robo de datos personales de sus clientes. Entre la información comprometida se encuentran nombres y direcciones de los afiliados al programa. Quienes sean miembros de Fun Miles en estas islas deben estar alertas ante posibles usos fraudulentos de sus datos. Se recomienda monitorear cuentas personales y estar atentos a comunicaciones oficiales del programa sobre medidas de protección. Este tipo de incidente puede afectar especialmente a migrantes que han compartido datos de identidad y domicilio al registrarse en servicios locales.",
       "category": "curacao",
@@ -215,30 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2641084",
       "date": "2026-11-26"
-    },
-    {
-      "title": "El seguro de incapacidad laboral para autónomos en Países Bajos se retrasa indefinidamente",
-      "summary": "El gobierno neerlandés ha confirmado que el seguro obligatorio de incapacidad laboral para trabajadores autónomos (zzp'ers) no estará listo antes del 1 de enero de 2030, y no ha fijado una nueva fecha de entrada en vigor. Los organismos encargados de gestionarlo, la Belastingdienst y el UWV, no tienen capacidad suficiente para implementarlo: el primero por falta de recursos informáticos y el segundo por listas de espera ya demasiado largas. Este seguro estaba pensado como red de protección para autónomos que no pueden acceder a seguros privados por enfermedad previa o por coste elevado, con una prima máxima de 171 euros al mes. Los migrantes hispanohablantes que trabajen como autónomos en Países Bajos deberán seguir buscando alternativas privadas o esperar a nuevos anuncios del gobierno sobre el calendario definitivo.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641126",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Menores refugiados solos en Países Bajos enfrentan trauma, adicciones y falta de apoyo",
-      "summary": "La muerte de un joven sirio encontrado en un congelador en Utrecht ha puesto en evidencia una problemática más amplia: los menores migrantes no acompañados en los Países Bajos sufren traumas severos, adicciones y falta de vivienda estable. Las organizaciones de ayuda señalan que el acceso a atención psicológica especializada y a centros de desintoxicación es muy difícil para este grupo, con largas listas de espera y pocos recursos disponibles. Muchos de estos jóvenes terminan en la calle y son vulnerables a ser captados por redes criminales y de narcotráfico. En Utrecht, más de 160 jóvenes en esta situación presentan problemas mentales graves y adicciones, y la ciudad recibe fondos que los expertos consideran insuficientes. Tanto trabajadores sociales como representantes políticos piden una estrategia nacional coordinada entre municipios, servicios sociales e instituciones de salud para evitar tragedias similares.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641120",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Países Bajos prohibirá el uso de trabajadores temporales en mataderos a partir de 2028",
-      "summary": "El secretario de Estado holandés ha advertido sobre condiciones laborales graves en la industria cárnica, incluyendo mal trato y vivienda inadecuada para trabajadores migrantes. A partir del 1 de marzo de 2028, entrará en vigor una prohibición para contratar trabajadores a través de agencias de empleo temporal (uitzendbureaus) en empresas cárnicas dedicadas al sacrificio, procesamiento, refrigeración y congelación. Los contratos existentes tendrán un período de transición hasta el 1 de junio de 2028. Esta medida afecta directamente a muchos migrantes que actualmente trabajan en este sector a través de agencias temporales. Las empresas del sector deberán adaptar sus modelos de contratación antes de esas fechas límite.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2640966",
-      "date": "2026-11-25"
     }
   ]
 }
