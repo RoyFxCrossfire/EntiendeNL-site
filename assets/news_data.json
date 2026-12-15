@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Curazao y las islas caribeñas neerlandesas reciben millones en subsidios europeos",
+      "summary": "Entre 2021 y 2024, Curazao y las otras cinco islas caribeñas del Reino de los Países Bajos recibieron en conjunto 13,3 millones de euros en subsidios europeos, distribuidos en 256 proyectos. Estos fondos pueden financiar iniciativas locales que impacten en áreas como empleo, vivienda e infraestructura, sectores que afectan directamente a los residentes y migrantes en la isla. Para quienes viven o planean mudarse a Curazao, es útil estar atentos a los proyectos financiados, ya que algunos pueden generar oportunidades laborales o mejoras en servicios públicos.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/14/caribische-eilanden-halen-steeds-meer-europees-subsidiegeld-binnen/",
+      "date": "2026-12-15"
+    },
+    {
       "title": "Familia en Curazao lleva siete meses sin agua ni electricidad cerca del aeropuerto",
       "summary": "Una familia residente en las cercanías del aeropuerto de Curazao, en la zona de The Dome, lleva siete meses sin acceso a servicios básicos como agua y electricidad. El caso fue reportado por el diario Amigoe y ha generado atención pública en la isla. Esta situación pone de relieve los problemas de acceso a servicios públicos esenciales que pueden afectar a residentes y migrantes en ciertas zonas de Curazao. Quienes vivan o planeen mudarse a la isla deben tener en cuenta que el acceso a suministros básicos puede variar según la ubicación y las circunstancias del inmueble.",
       "category": "curacao",
@@ -231,14 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2641243",
       "date": "2026-11-27"
-    },
-    {
-      "title": "Ley de transparencia salarial en Países Bajos se retrasa de nuevo: no habrá antes de julio de 2025",
-      "summary": "Una ley europea que obliga a los empleadores en los Países Bajos a garantizar igualdad salarial entre hombres y mujeres ha vuelto a ser postergada. Originalmente prevista para el 1 de julio de 2024, luego aplazada al 1 de enero de 2027, ahora la nueva fecha estimada es el 1 de julio de 2025, según declaró el ministro de Asuntos Sociales. La ley, cuando entre en vigor, prohibirá preguntar a los candidatos su salario anterior durante las entrevistas de trabajo y permitirá a los empleados conocer los sueldos de compañeros con funciones similares. Además, establecerá que la diferencia salarial por trabajo equivalente no podrá superar el 5%. Esto afecta también a trabajadores migrantes en los Países Bajos, quienes podrán usar estos derechos para reclamar equidad salarial frente a sus empleadores.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641084",
-      "date": "2026-11-26"
     }
   ]
 }
