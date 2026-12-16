@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "title": "Cambios en salarios netos en Países Bajos para 2027: quién gana y quién pierde",
+      "summary": "A partir de 2027, la mayoría de los trabajadores en los Países Bajos recibirán un salario neto algo más alto, aunque su sueldo bruto no cambie, debido a ajustes en los tramos del impuesto sobre la renta y mayores deducciones fiscales. Los trabajadores con salario mínimo también se beneficiarán, ya que el salario mínimo por hora subirá de 14,99 a 15,29 euros, lo que supone entre 39 y 45 euros más al mes para quienes trabajan a tiempo completo. Los jóvenes de 16 a 20 años verán aumentos especialmente significativos en su salario mínimo juvenil. Sin embargo, quienes ganen entre 1.250 y 2.000 euros brutos al mes, entre ellos muchos trabajadores a tiempo parcial, perderán entre 8 y 14 euros netos mensuales. A pesar de estas mejoras, el Centraal Planbureau estima que el hogar promedio perderá un 0,1% de poder adquisitivo, ya que el aumento salarial no compensa del todo la inflación y el incremento de cargas fiscales.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644117",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Sindicatos y gobierno neerlandés negociarán en enero cambios al sistema de seguridad social",
+      "summary": "En enero reanudan las conversaciones entre sindicatos, empleadores y el gobierno de los Países Bajos sobre el futuro del sistema de seguridad social. El sindicato CNV exige que se mantenga el pago del salario durante dos años en caso de enfermedad, algo que el gobierno había considerado recortar. También se debatirán las prestaciones por desempleo (WW) y por incapacidad laboral (WIA), que afectan directamente a trabajadores, incluidos los migrantes. Además, CNV propone obligar legalmente a los empleadores a contratar a personas con discapacidad laboral parcial o total. Estos cambios pueden impactar los derechos laborales de cualquier persona que trabaje en los Países Bajos, independientemente de su nacionalidad.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644183",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Países Bajos distribuye casi 100.000 plazas de acogida para solicitantes de asilo entre los municipios",
+      "summary": "El ministro de Asilo y Migración, Van den Brink, ha anunciado la distribución oficial de 98.037 plazas de acogida para solicitantes de asilo entre los municipios neerlandeses, en aplicación de la llamada 'ley de distribución' (spreidingswet). Los municipios tienen la obligación legal de garantizar esas plazas antes del 1 de julio de 2027. El ministro ha advertido que la ley se aplicará con firmeza, aunque espera que no sea necesario recurrir a medidas coercitivas. Los municipios que superen su cuota asignada podrán recibir financiación adicional, y es posible que algunos queden exentos si ya han contribuido suficientemente en el pasado o acogen a un número elevado de refugiados ucranianos. Las autoridades hacen un llamamiento a ofrecer plazas permanentes en lugar de temporales, especialmente pensando en familias con niños.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644155",
+      "date": "2026-12-16"
+    },
+    {
       "title": "La UE presenta nueva ley para mejorar las condiciones laborales en Europa",
       "summary": "La Comisión Europea ha presentado la llamada Ley de Empleos de Calidad, una iniciativa legislativa que busca actualizar las normas laborales europeas ante los cambios del mundo del trabajo, incluyendo la inteligencia artificial y la cultura de conectividad permanente. Esta ley podría afectar las condiciones de empleo de los trabajadores migrantes hispanohablantes residentes en los Países Bajos, ya que las directivas europeas se trasladan a la legislación nacional. Aunque aún está en fase de propuesta, su aprobación implicaría cambios en áreas como contratos, derechos laborales y protección de trabajadores. Los migrantes que trabajan a través de agencias de trabajo temporal (uitzendbureaus) podrían verse especialmente beneficiados si la ley refuerza las garantías para empleos precarios o atípicos. Se recomienda estar atentos al avance de esta normativa en el Parlamento Europeo y su posterior implementación en los Países Bajos.",
       "category": "europa",
@@ -215,30 +239,6 @@
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/12/02/curacaose-ministeries-van-justitie-onderwijs-en-sociale-ontwikkeling-bundelen-krachten-voor-veiligere-wijken/",
       "date": "2026-12-03"
-    },
-    {
-      "title": "Nueva ley regula agencias de trabajo temporal en Países Bajos desde enero para proteger a migrantes",
-      "summary": "A partir del 1 de enero entra en vigor la Ley WTTA en los Países Bajos, que obliga a todas las empresas que ceden personal a terceros a obtener una autorización oficial, presentar un certificado de conducta y depositar una fianza de 100.000 euros. Las empresas autorizadas quedarán inscritas en un registro público, lo que busca hacer el mercado más transparente y combatir abusos como el subpago, el exceso de horas y las malas condiciones de vivienda que sufren muchos trabajadores migrantes. La nueva Autoridad Holandesa del Mercado de Cesión de Trabajadores (NAU) supervisará el cumplimiento y aclara que tanto empresas extranjeras como autónomos que se 'alquilen' a sí mismos deben registrarse bajo esta ley. Sin embargo, la organización FairWork advierte que siguen existiendo vías para eludir la norma, como el falso trabajo autónomo o la subcontratación a empresas extranjeras, y señala que la ley no resuelve la dependencia que surge cuando el empleador controla a la vez el trabajo y la vivienda del migrante.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642035",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Nuevas reglas para agencias de trabajo temporal en Países Bajos desde enero",
-      "summary": "A partir del 1 de enero entran en vigor cambios importantes en la regulación de las agencias de trabajo temporal (uitzendbureaus) en los Países Bajos, con el objetivo de combatir la explotación de trabajadores migrantes y otras irregularidades del sector. Hasta ahora, cualquier empresario podía abrir una agencia de empleo temporal simplemente registrándose en la Cámara de Comercio, lo que permitió que el número de uitzendbureaus creciera de 4.000 en 1998 a unos 15.000 actualmente. Con las nuevas normas, se establece un sistema de requisitos más estrictos que las empresas deberán cumplir para operar en este mercado. Algunas empresas que no son propiamente uitzendbureaus pero quedan sujetas a la nueva ley han expresado su preocupación por la carga administrativa que esto implica.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642036",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Fondo de emergencia energético en Países Bajos: cómo solicitar ayuda para pagar la factura de energía",
-      "summary": "El Fondo de Emergencia Energético (Noodfonds Energie) de los Países Bajos abre solicitudes del 4 de enero al 7 de mayo de 2027 para hogares con dificultades para pagar su factura de energía. Pueden solicitarlo hogares con ingresos brutos de hasta el 130% del mínimo social que destinen más del 8% de sus ingresos a energía, o hasta el 200% del mínimo social si gastan el 10% o más. El fondo cubre la mitad del gasto energético que supere esos umbrales, y este año cuenta con 193 millones de euros para atender a unos 500.000 hogares. A diferencia de años anteriores, este año el fondo permanecerá abierto cuatro meses y todos los que cumplan los requisitos recibirán ayuda. También es posible solicitar la ayuda en papel, sin necesidad de DigiD, lo que facilita el acceso a quienes no disponen de identificación digital neerlandesa.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641750",
-      "date": "2026-12-02"
     }
   ]
 }
