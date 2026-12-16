@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "title": "La UE presenta nueva ley para mejorar las condiciones laborales en Europa",
+      "summary": "La Comisión Europea ha presentado la llamada Ley de Empleos de Calidad, una iniciativa legislativa que busca actualizar las normas laborales europeas ante los cambios del mundo del trabajo, incluyendo la inteligencia artificial y la cultura de conectividad permanente. Esta ley podría afectar las condiciones de empleo de los trabajadores migrantes hispanohablantes residentes en los Países Bajos, ya que las directivas europeas se trasladan a la legislación nacional. Aunque aún está en fase de propuesta, su aprobación implicaría cambios en áreas como contratos, derechos laborales y protección de trabajadores. Los migrantes que trabajan a través de agencias de trabajo temporal (uitzendbureaus) podrían verse especialmente beneficiados si la ley refuerza las garantías para empleos precarios o atípicos. Se recomienda estar atentos al avance de esta normativa en el Parlamento Europeo y su posterior implementación en los Países Bajos.",
+      "category": "europa",
+      "source": "Europa.eu",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "El gobierno neerlandés destina 10 millones de euros para ayudar a hogares con pobreza energética oculta",
+      "summary": "El gabinete holandés ha reservado 10 millones de euros para que los municipios identifiquen y apoyen a personas con 'pobreza energética oculta': hogares de bajos ingresos que apagan la calefacción por miedo a facturas altas y, precisamente por eso, no califican para el Fondo de Emergencia Energética. Los municipios podrán usar ese dinero para buscar proactivamente a quienes necesitan ayuda, enviar coaches energéticos a domicilio y orientar sobre otras prestaciones y subsidios disponibles. Desde el 4 de enero, el sitio web del Noodfonds Energie habilitará un botón donde cualquier persona podrá registrar su correo electrónico para que el municipio detecte si necesita asistencia, sin necesidad de hacer una solicitud formal. Esta medida es especialmente relevante para migrantes con ingresos bajos, quienes a menudo no acceden a estas ayudas por desconocimiento o por no aparecer en los registros de consumo elevado. Durante las visitas domiciliarias, los coaches también pueden ayudar a tramitar otras prestaciones y toeslagen (subsidios fiscales).",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2643895",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Calefacción por red de calor sube hasta un 45% en Países Bajos para 2027",
+      "summary": "Aproximadamente 700.000 hogares en los Países Bajos que dependen de redes de calor urbano (warmtenet) pagarán considerablemente más en 2027. Empresas como Eneco y Ennatuurlijk aplicarán el precio máximo legal fijado por el regulador ACM: 59,31 euros por gigajulio, lo que supone un aumento de casi el 45% en la tarifa variable. Para un hogar con consumo promedio, los costes anuales totales subirán varios cientos de euros. Los hogares conectados a estas redes no pueden elegir proveedor, por lo que están sujetos a estas subidas. El regulador ACM ha advertido que algunas familias podrían tener dificultades para asumir estos nuevos costes, y vigilará que las empresas no aprovechen la situación para obtener beneficios excesivos.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644048",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Largas esperas en el UWV para cobrar la prestación por incapacidad laboral (WIA)",
+      "summary": "El UWV, el organismo neerlandés de seguros sociales, acumula graves retrasos en la tramitación de solicitudes de la WIA, la prestación para empleados que llevan más de dos años de baja por enfermedad. Actualmente casi 14.000 personas esperan más de seis meses para ser evaluadas, y esa cifra podría llegar a 41.000 en 2025 si no se toman medidas. El ministro de Asuntos Sociales anunció cambios en el UWV para simplificar la normativa y agilizar los trámites. Esto afecta a cualquier trabajador en los Países Bajos, incluidos migrantes, que lleven más de dos años de baja y necesiten solicitar esta prestación. Mientras tanto, quienes ya están en lista de espera deberán seguir pendientes de las novedades del UWV, ya que los retrasos pueden tener consecuencias económicas directas.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644075",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "El gobierno neerlandés interviene en el UWV por las largas listas de espera para reconocimiento de incapacidad laboral",
+      "summary": "El gobierno de los Países Bajos ha decidido intervenir en el UWV, el organismo que gestiona las prestaciones por incapacidad laboral (WIA), debido al creciente retraso en la evaluación de trabajadores que no pueden trabajar por enfermedad o lesión. Actualmente casi 14.000 personas llevan más de seis meses esperando una valoración, cifra que podría alcanzar los 41.000 el próximo año y los 200.000 en 2030 si no se toman medidas. Para los migrantes que trabajan en los Países Bajos, esto es relevante porque cualquier persona en situación de incapacidad laboral prolongada depende de estas evaluaciones para acceder a prestaciones económicas. El ministro de Asuntos Sociales nombrará a un comisario gubernamental para agilizar los cambios organizativos y reducir la presión sobre los médicos evaluadores. Las negociaciones con sindicatos y empleadores para reformar la legislación comenzarán en enero, con el objetivo de aprobar un primer paquete de medidas urgentes en primavera.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644018",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Familias en los Países Bajos pierden hasta 700 euros al mes cuando sus hijos cumplen 18 años",
+      "summary": "En los Países Bajos, cuando un hijo cumple 18 años, los padres dejan de recibir la asignación por hijo (kinderbijslag) y, si cobran asistencia social, también desaparece el complemento por hijo (kindgebonden budget), lo que puede suponer hasta 700 euros menos al mes. Esto afecta especialmente a familias de bajos ingresos, incluidas muchas familias migrantes, que dependen de estas ayudas para cubrir gastos del hogar. A partir de los 23 años del hijo, también se reduce la ayuda al alquiler (huurtoeslag), y si el hijo tiene 27 años o más y sigue en casa, baja además la prestación de asistencia social de los padres. El problema se agrava porque la edad media a la que los jóvenes se independizan ha subido a 24 años, en parte por la escasez de vivienda asequible. Las familias que atraviesen esta situación pueden acudir a su municipio o a organizaciones como el Nibud para recibir orientación sobre gestión financiera y posibles apoyos locales.",
+      "category": "nederland",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644037",
+      "date": "2026-12-16"
+    },
+    {
       "title": "Curazao y las islas caribeñas neerlandesas reciben millones en subsidios europeos",
       "summary": "Entre 2021 y 2024, Curazao y las otras cinco islas caribeñas del Reino de los Países Bajos recibieron en conjunto 13,3 millones de euros en subsidios europeos, distribuidos en 256 proyectos. Estos fondos pueden financiar iniciativas locales que impacten en áreas como empleo, vivienda e infraestructura, sectores que afectan directamente a los residentes y migrantes en la isla. Para quienes viven o planean mudarse a Curazao, es útil estar atentos a los proyectos financiados, ya que algunos pueden generar oportunidades laborales o mejoras en servicios públicos.",
       "category": "curacao",
@@ -191,54 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2641750",
       "date": "2026-12-02"
-    },
-    {
-      "title": "Provincias exigen que todos los municipios cumplan con la acogida de solicitantes de asilo en Países Bajos",
-      "summary": "Las provincias de los Países Bajos advierten que los municipios que no cumplen con sus obligaciones de acogida de solicitantes de asilo bajo la Ley de Distribución (Spreidingswet) no pueden seguir evadiendo su responsabilidad. El ministro de Asilo y Migración, Bart van den Brink, tiene la facultad de intervenir y asumir las competencias de los ayuntamientos que incumplan. Actualmente, unas 17.000 personas con estatus de refugiado reconocido siguen en centros de asilo a la espera de una vivienda regular, lo que sobrecarga el sistema. Las provincias tienen la obligación legal de garantizar que los municipios alojen a estos statushouders en viviendas ordinarias. Este contexto afecta directamente a migrantes y solicitantes de asilo que esperan una resolución de su situación o una vivienda definitiva en los Países Bajos.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641826",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "Países Bajos busca ampliar el alquiler de habitaciones en casas particulares para aliviar la escasez de vivienda",
-      "summary": "El gobierno neerlandés quiere impulsar el llamado 'hospita verhuur', es decir, el alquiler de una habitación dentro de la propia vivienda del propietario, con el objetivo de crear hasta 100.000 cuartos disponibles, especialmente para estudiantes y personas con ingresos limitados. Para ello, se planea una reforma legal que introduciría contratos temporales y eliminaría trabas relacionadas con las hipotecas, que actualmente impiden a muchos propietarios alquilar. La ley estaba prevista para entrar en vigor el 1 de enero, pero como el Parlamento aún no ha votado, podría retrasarse hasta el 1 de julio. Para los migrantes hispanohablantes que buscan vivienda en los Países Bajos, esta modalidad puede ser una opción accesible en un mercado inmobiliario muy tensionado. Conviene estar atentos a la aprobación definitiva de esta legislación, ya que podría ampliar la oferta de habitaciones disponibles en los próximos meses.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641370",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Puntos de ayuda digital en Países Bajos atienden cada vez más usuarios pero enfrentan recortes de financiación",
-      "summary": "En los Países Bajos existen centros de apoyo llamados Informatiepunt Digitale Overheid (IDO), presentes principalmente en bibliotecas, donde cualquier persona puede recibir ayuda gratuita para realizar trámites digitales con el gobierno, como solicitar subsidios, gestionar impuestos o pedir financiación estudiantil. Estos puntos son especialmente útiles para quienes tienen dificultades con el idioma o habilidades digitales limitadas, un perfil común entre migrantes hispanohablantes. El año pasado atendieron 173.000 consultas, un aumento de más de 40.000 respecto al año anterior, y la mitad de los usuarios tiene menos de 65 años. Sin embargo, su financiación está en riesgo: a partir de 2028 los municipios recibirán menos fondos del gobierno central y podrían destinar ese dinero a otras prioridades. Si necesitas ayuda con trámites digitales en los Países Bajos, puedes acudir a tu biblioteca local para localizar el IDO más cercano.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641340",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Países Bajos no está obligado a asistir a residentes de Gaza con permiso provisional",
-      "summary": "Un tribunal de La Haya resolvió en un juicio sumario que los Países Bajos no tiene obligación de prestar asistencia consular a 111 habitantes de Gaza que contaban con un permiso de residencia neerlandés provisional. La sentencia establece un precedente sobre los límites de la responsabilidad del Estado hacia titulares de permisos que se encuentran fuera del país en zonas de conflicto. Esto es relevante para migrantes hispanohablantes con permisos de residencia en los Países Bajos que puedan encontrarse en el extranjero, ya que ilustra que la tenencia de un permiso provisional no garantiza automáticamente asistencia consular del gobierno neerlandés.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/11/27/nederland-is-niet-verplicht-om-inwoners-gaza-met-verblijfsvergunning-te-helpen/",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "El gobierno neerlandés califica de grave el escándalo en la administración tributaria de Curazao",
-      "summary": "El secretario de Estado de Relaciones del Reino, Eric van der Burg, ha declarado que considera muy serios los hallazgos del organismo de auditoría gubernamental SOAB sobre la administración tributaria de Curazao. Sus comentarios se produjeron en respuesta a preguntas formuladas por miembros del Parlamento neerlandés. Este escándalo afecta directamente a residentes y migrantes en Curazao, ya que involucra al organismo responsable de gestionar los impuestos en la isla. Las personas que viven o trabajan en Curazao deben estar atentas a posibles cambios o irregularidades en la gestión fiscal que puedan repercutir en sus obligaciones tributarias.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/11/27/van-der-burg-benadrukt-ernst-in-belastingdienst-schandaal/",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "Tribunal holandés niega obligación del Estado de ayudar a gazatíes a obtener visa para Países Bajos",
-      "summary": "Un tribunal de La Haya resolvió que el Estado neerlandés no está obligado a prestar asistencia consular a 111 demandantes de Gaza que necesitan recoger su visado en la embajada holandesa en Jordania. Entre los afectados hay personas con visas aprobadas por el IND para reunificación familiar, trabajo o estudios en Países Bajos, así como un menor que requiere atención médica urgente. El procedimiento vigente exige que el visado de entrada (MVV) sea recogido en persona en la representación diplomática holandesa correspondiente, lo que resulta imposible para quienes no pueden salir de Gaza. El juez reconoció la gravedad de la situación, pero señaló que la decisión de brindar ayuda extraordinaria corresponde al poder político, no a los tribunales. Los abogados de los demandantes han anunciado que recurrirán la sentencia en apelación.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2641243",
-      "date": "2026-11-27"
     }
   ]
 }
