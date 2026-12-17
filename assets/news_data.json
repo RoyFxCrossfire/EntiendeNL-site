@@ -1,6 +1,62 @@
 {
   "articles": [
     {
+      "title": "El banco central busca hacer los pagos digitales más accesibles y baratos en Curazao",
+      "summary": "El Banco Central de Curazao y Sint Maarten (CBCS) tiene planes para mejorar el sistema de pagos digitales en ambos territorios. Según un estudio reciente, el objetivo es que realizar transacciones digitales sea más fácil, económico y confiable para los habitantes. Este tipo de cambio puede beneficiar directamente a los migrantes y residentes que realizan pagos cotidianos, transfieren dinero o gestionan sus finanzas en la isla. Aunque aún no se han anunciado plazos concretos de implementación, la iniciativa parte de una institución oficial con capacidad regulatoria en el sector financiero.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/16/cbcs-wil-digitaal-betalen-op-curacao-makkelijker-en-goedkoper-maken/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Viudas y huérfanos en Curazao recibirán bono de fin de año de 400 florines",
+      "summary": "El gobierno de Curazao realizará el viernes un pago extraordinario de 400 florines a las personas que reciben pensión de viudedad u orfandad (AWW). El bono se acreditará automáticamente, sin necesidad de realizar ningún trámite adicional. Esta medida beneficia a quienes ya están inscritos en el sistema de seguridad social SVB bajo la categoría AWW. Los migrantes residentes en Curazao que se encuentren en esta situación deben verificar que sus datos bancarios estén actualizados ante la SVB para recibir el pago sin inconvenientes.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/16/weduwen-en-wezen-ontvangen-vrijdag-400-gulden-eindejaarsbonus/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "El Banco Central advierte que el crecimiento económico de Curazao no llega a los residentes",
+      "summary": "El presidente en funciones del Banco Central de Curazao y Sint-Maarten (CBCS), Ference Lamp, ha criticado públicamente la gestión del gobierno de ambas islas. Según Lamp, aunque las economías de Curazao y Sint-Maarten registran crecimiento, los habitantes no perciben mejoras en su situación cotidiana. Esta advertencia es relevante para migrantes y residentes, ya que refleja posibles tensiones en el mercado laboral, el poder adquisitivo y el acceso a servicios en la isla. Los migrantes que dependen de empleos en sectores vinculados al turismo o al comercio local podrían verse afectados si las políticas económicas no generan beneficios concretos para la población residente.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/16/video-cbcs-president-uit-kritiek-op-aanpak-overheid-inwoners-eilanden-merken-niets-van-economische-groei/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Países Bajos planea guarderías casi gratuitas desde 2029: lo que deben saber las familias migrantes",
+      "summary": "El gobierno neerlandés ha enviado al parlamento una propuesta de ley para que, a partir de 2029, el Estado cubra el 95,6% del precio máximo por hora de guardería para todos los padres que trabajen, independientemente de sus ingresos. Con el nuevo sistema, el gobierno pagará directamente a los centros de cuidado infantil, eliminando el actual sistema de subsidios (toeslagen) que con frecuencia obliga a las familias a devolver dinero por haber cobrado de más. Las familias con ingresos medios y altos se beneficiarán económicamente, pero los hogares de bajos ingresos podrían pagar unos 113 euros más al año, aunque los municipios tendrán fondos para compensar a quienes más lo necesiten. Para las familias migrantes con hijos pequeños que trabajan en los Países Bajos, este cambio puede reducir significativamente el coste de la guardería y aportar mayor seguridad financiera. La propuesta aún debe ser aprobada por el parlamento antes de entrar en vigor.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644235",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Las tasas municipales subirán un 5,5% en promedio en los Países Bajos en 2027",
+      "summary": "Un estudio de la asociación Vereniging Eigen Huis revela que los impuestos y tasas municipales aumentarán en promedio un 5,5% en 2027 en los Países Bajos. Los hogares de dos o más personas pagarán más de 1.000 euros al año en casi tres cuartas partes de los municipios, sumando el impuesto sobre bienes inmuebles (OZB), la tasa de residuos y la tasa de alcantarillado. El OZB sube especialmente fuerte, con un aumento medio del 6,2%, aunque hay grandes diferencias según el municipio: algunas localidades como Rucphen o Roosendaal superan el 40% de incremento. Este aumento afecta tanto a propietarios como a inquilinos, por lo que los migrantes que alquilan vivienda también podrían notar el impacto indirectamente. La asociación pide a los municipios que no eleven el OZB por encima de la inflación, estimada entre el 2,7% y el 4% para 2027.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644323",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Los Países Bajos eliminarán el sexo de las nuevas tarjetas de identidad",
+      "summary": "El gobierno neerlandés planea introducir una nueva generación de tarjetas de identidad entre 2030 y 2032 que ya no incluirán el campo de género (m/f/x). La medida responde a una política de minimizar los datos personales registrados en documentos oficiales. Los pasaportes sí seguirán indicando el sexo, ya que así lo exigen los acuerdos internacionales, y el dato continuará almacenado en el registro municipal de personas (BRP). Esto afecta a cualquier persona residente en los Países Bajos, incluidos los migrantes, que soliciten o renueven su documento de identidad en ese período.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644346",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Ucranianos en Países Bajos piden derechos de residencia permanente",
+      "summary": "Casi cinco años después del inicio de la guerra en Ucrania, muchos refugiados ucranianos que viven en los Países Bajos ya no quieren regresar a su país y desean establecerse de forma definitiva. Sin embargo, su estatus especial de protección temporal no les permite acumular derechos de residencia permanente como lo harían otros migrantes. Ante esta situación, un grupo de ucranianos ha lanzado una petición para exigir más perspectivas de residencia definitiva. Este tema es relevante para la comunidad migrante en general, ya que ilustra cómo el tipo de permiso de residencia determina los derechos que se pueden construir con el tiempo en los Países Bajos.",
+      "category": "nederland",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2644342",
+      "date": "2026-12-17"
+    },
+    {
       "title": "Cambios en salarios netos en Países Bajos para 2027: quién gana y quién pierde",
       "summary": "A partir de 2027, la mayoría de los trabajadores en los Países Bajos recibirán un salario neto algo más alto, aunque su sueldo bruto no cambie, debido a ajustes en los tramos del impuesto sobre la renta y mayores deducciones fiscales. Los trabajadores con salario mínimo también se beneficiarán, ya que el salario mínimo por hora subirá de 14,99 a 15,29 euros, lo que supone entre 39 y 45 euros más al mes para quienes trabajan a tiempo completo. Los jóvenes de 16 a 20 años verán aumentos especialmente significativos en su salario mínimo juvenil. Sin embargo, quienes ganen entre 1.250 y 2.000 euros brutos al mes, entre ellos muchos trabajadores a tiempo parcial, perderán entre 8 y 14 euros netos mensuales. A pesar de estas mejoras, el Centraal Planbureau estima que el hogar promedio perderá un 0,1% de poder adquisitivo, ya que el aumento salarial no compensa del todo la inflación y el incremento de cargas fiscales.",
       "category": "trabajo",
@@ -183,62 +239,6 @@
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/12/04/negen-zorginstellingen-eisen-gelijke-behandeling-care-sector-mag-niet-achterblijven-bij-cmc/",
       "date": "2026-12-05"
-    },
-    {
-      "title": "El COA quiere eliminar restricciones municipales sobre qué solicitantes de asilo pueden alojarse en cada localidad",
-      "summary": "El nuevo director del COA, Remco Bakker, quiere acabar con la práctica de que los municipios excluyan a ciertos grupos de solicitantes de asilo de sus centros de acogida, como hombres solos o personas de países considerados seguros. El ministro de Asilo y Migración, Van den Brink, respalda esta postura, argumentando que dichas restricciones hacen inviable la gestión del sistema de acogida, especialmente ante la escasez de plazas disponibles. En la actualidad, el centro de Ter Apel soporta una sobrecarga importante, en parte porque otros municipios se niegan a recibir a determinados perfiles de solicitantes. Bakker reconoce que convencer a los municipios será difícil, dado que anteriormente se habían pactado otras condiciones, pero considera que eliminar estas restricciones aportará mayor estabilidad al sistema de acogida. Este cambio de política podría afectar la distribución de solicitantes de asilo en todo el país y la forma en que se gestionan los procedimientos de asilo.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642305",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Ter Apel sigue sin solución para la conflictividad de solicitantes de asilo sin posibilidades de residencia",
-      "summary": "En Ter Apel, localidad donde se encuentra el principal centro de registro de asilo en los Países Bajos, existe un grupo de entre 300 y 400 solicitantes de asilo procedentes de países considerados seguros, como Marruecos y Túnez, que generan problemas de orden público como robos e intimidaciones. Estas personas tienen muy pocas posibilidades de obtener un permiso de residencia, pero pueden permanecer en los Países Bajos mientras su procedimiento de asilo sigue en curso. El ministro de Asilo, Bart van den Brink, ha anunciado medidas para agilizar los trámites de este perfil de solicitantes y trasladarlos a otros centros, con vistas a facilitar su expulsión. Sin embargo, la falta de plazas en otros centros de acogida y la negativa de otros municipios a recibirlos complican cualquier solución a corto plazo. Las negociaciones entre el municipio de Westerwolde y el COA (Agencia Central de Acogida de Solicitantes de Asilo) están paralizadas a la espera de un nuevo acuerdo administrativo sobre las condiciones de acogida.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642355",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "Curazao anuncia aumento del salario mínimo de al menos 5%",
-      "summary": "El gobierno de Curazao, encabezado por el primer ministro Gilmar 'Pik' Pisas, ha anunciado un incremento de al menos el 5% en el salario mínimo de la isla. El anuncio fue realizado en una conferencia de prensa y representa una medida que afecta directamente a todos los trabajadores que residen y laboran en Curazao, incluidos los migrantes. Este aumento implica que los empleadores deberán ajustar los salarios de quienes actualmente cobran el mínimo establecido por ley. Los migrantes hispanohablantes que trabajan en la isla deben estar atentos a cuándo entra en vigor el nuevo salario y verificar que su remuneración se actualice conforme a la nueva normativa.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/04/curacao-werkt-aan-een-dikkere-portemonnee-pisas-belooft-verhoging-minimumloon/",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Países Bajos suspende multas por falso autónomo hasta que haya nueva ley",
-      "summary": "El gobierno neerlandés ha anunciado un período de transición en el que la Agencia Tributaria (Belastingdienst) no impondrá multas administrativas a empresas que contraten trabajadores como autónomos (zzp'ers) cuando debería haberlos contratado como empleados, práctica conocida como 'schijnzelfstandigheid' o falso autónomo. Esta moratoria de multas se extenderá hasta que entre en vigor una nueva ley sobre trabajadores independientes, prevista para aproximadamente 2028. Durante este período, la Belastingdienst seguirá actuando en casos claros de abuso o fraude intencional, donde sí podrán aplicarse sanciones más graves. Quienes trabajen como autónomos o contraten autónomos deben saber que, aunque no haya multas inmediatas, aún pueden enfrentarse a liquidaciones retroactivas de cotizaciones sociales si se determina que hubo una relación laboral encubierta. Esta medida afecta tanto a migrantes que trabajan como zzp'ers en los Países Bajos como a empresas que los contratan.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642154",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "El gobierno neerlandés apela la sentencia que obliga a mantener multas por demoras en casos de asilo",
-      "summary": "Un tribunal determinó que la IND debe seguir pagando multas económicas a los solicitantes de asilo cuando no resuelve sus casos dentro del plazo legal. El gobierno, encabezado por el ministro Van den Brink, considera que estas multas son injustificadas y presentó un recurso de apelación ante el Consejo de Estado. Según el ministro, las multas suponen cientos de millones de euros al año y generan tal volumen de trámites adicionales que ralentizan aún más el trabajo de la IND. El tribunal de primera instancia argumentó que eliminar estas multas violaría las normas europeas, ya que los solicitantes de asilo deben contar con un mecanismo efectivo para exigir una resolución a tiempo. La decisión final quedará en manos de la sección de lo contencioso-administrativo del Consejo de Estado.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642216",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Reportaje especial: así es por dentro el centro de asilo de Ter Apel",
-      "summary": "El programa de televisión Nieuwsuur ofrece un recorrido inédito de 13 horas dentro del centro de recepción de solicitantes de asilo del COA en Ter Apel, uno de los principales puntos de entrada para quienes buscan protección en los Países Bajos. El equipo periodístico acompaña al personal y conversa directamente con solicitantes de asilo sobre su experiencia en el centro. Además, se aborda la preocupación persistente por un grupo de personas que generan incidentes en Ter Apel, tema que el nuevo director del COA, Remco Bakker, comenta en entrevista. Este reportaje puede ser de interés para migrantes y solicitantes de asilo que quieran entender cómo funciona este centro de acogida desde adentro.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642242",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Curazao une ministerios para mejorar seguridad y bienestar en los barrios",
-      "summary": "Los ministerios de Justicia, Educación y Desarrollo Social de Curazao anuncian una colaboración estructural para combatir problemas sociales y criminalidad en los barrios de la isla. Esta iniciativa conjunta busca abordar de forma coordinada situaciones que afectan a residentes y comunidades locales, incluyendo a migrantes que viven en esas zonas. Para los migrantes hispanohablantes en Curazao, esta cooperación interministerial puede influir en el acceso a servicios sociales, programas de bienestar y condiciones de seguridad en sus vecindarios. Conviene estar atentos a las medidas concretas que surjan de esta alianza, ya que podrían implicar nuevos programas o requisitos relacionados con el ministerio SOAW, que gestiona asuntos laborales y de seguridad social.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/02/curacaose-ministeries-van-justitie-onderwijs-en-sociale-ontwikkeling-bundelen-krachten-voor-veiligere-wijken/",
-      "date": "2026-12-03"
     }
   ]
 }
