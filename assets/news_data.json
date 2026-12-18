@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "La Comisión Europea reconoce el Día Internacional del Migrante",
+      "summary": "Con motivo del Día Internacional del Migrante, la Comisión Europea emitió una declaración reconociendo las contribuciones y la resiliencia de los millones de migrantes que viven en todo el mundo. El comunicado fue firmado por altos cargos de la Comisión, incluyendo la vicepresidenta ejecutiva Virkkunen y los comisarios Brunner y Šuica. Aunque se trata de una declaración de carácter simbólico, refleja la postura oficial de la UE hacia la migración, lo que puede tener implicaciones en futuras políticas que afecten a residentes migrantes en países como los Países Bajos. Los migrantes hispanohablantes en los Países Bajos pueden seguir este tipo de pronunciamientos institucionales como indicadores de la dirección que tomará la política migratoria europea.",
+      "category": "europa",
+      "source": "Europa.eu",
+      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
+      "date": "2026-12-18"
+    },
+    {
       "title": "El banco central busca hacer los pagos digitales más accesibles y baratos en Curazao",
       "summary": "El Banco Central de Curazao y Sint Maarten (CBCS) tiene planes para mejorar el sistema de pagos digitales en ambos territorios. Según un estudio reciente, el objetivo es que realizar transacciones digitales sea más fácil, económico y confiable para los habitantes. Este tipo de cambio puede beneficiar directamente a los migrantes y residentes que realizan pagos cotidianos, transfieren dinero o gestionan sus finanzas en la isla. Aunque aún no se han anunciado plazos concretos de implementación, la iniciativa parte de una institución oficial con capacidad regulatoria en el sector financiero.",
       "category": "curacao",
@@ -231,14 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2642736",
       "date": "2026-12-07"
-    },
-    {
-      "title": "Instituciones de salud en Curazao exigen trato igualitario frente al CMC",
-      "summary": "Nueve instituciones del sector de cuidados (care sector) en Curazao han manifestado públicamente su inconformidad con una decisión del gobierno local que consideran discriminatoria. Según estas organizaciones, el Curaçao Medical Center (CMC) recibe condiciones favorables que no se extienden al resto del sector de salud. Esta situación puede afectar la calidad y disponibilidad de servicios de atención para residentes y migrantes que dependen de estas instituciones. El conflicto podría derivar en cambios en la cobertura o financiamiento de servicios de salud en la isla, algo relevante para quienes cotizan al seguro social (SVB) o utilizan estos centros de atención.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/04/negen-zorginstellingen-eisen-gelijke-behandeling-care-sector-mag-niet-achterblijven-bij-cmc/",
-      "date": "2026-12-05"
     }
   ]
 }
