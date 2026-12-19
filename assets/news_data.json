@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Países Bajos destinará 8 millones de euros a mejorar la gobernanza en Curazao, pero controlará su uso",
+      "summary": "El secretario de Estado de Relaciones del Reino, Eric van der Burg, anunció que los Países Bajos están dispuestos a aportar 8 millones de euros para mejorar la administración pública en Curazao. Sin embargo, La Haya insiste en mantener el control sobre cómo se gastan esos fondos, independientemente de la confianza que tenga en las autoridades de la isla. Esta decisión refleja la relación de supervisión que ejerce el Reino sobre Curazao en materia de gobernanza. Para los migrantes y residentes en la isla, mejoras en la administración pública pueden traducirse en servicios más eficientes, incluyendo trámites de residencia, trabajo y seguridad social.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/18/van-der-burg-wantrouwt-curacao-niet-maar-houdt-voet-bij-stuk-nederland-bepaalt-waar-8-miljoen-euro-voor-gebruikt-wordt/",
+      "date": "2026-12-19"
+    },
+    {
       "title": "La Comisión Europea reconoce el Día Internacional del Migrante",
       "summary": "Con motivo del Día Internacional del Migrante, la Comisión Europea emitió una declaración reconociendo las contribuciones y la resiliencia de los millones de migrantes que viven en todo el mundo. El comunicado fue firmado por altos cargos de la Comisión, incluyendo la vicepresidenta ejecutiva Virkkunen y los comisarios Brunner y Šuica. Aunque se trata de una declaración de carácter simbólico, refleja la postura oficial de la UE hacia la migración, lo que puede tener implicaciones en futuras políticas que afecten a residentes migrantes en países como los Países Bajos. Los migrantes hispanohablantes en los Países Bajos pueden seguir este tipo de pronunciamientos institucionales como indicadores de la dirección que tomará la política migratoria europea.",
       "category": "europa",
@@ -230,14 +238,6 @@
       "category": "curacao",
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/12/07/wonen-op-curacao-flink-duurder-in-oktober/",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Países Bajos: familias con apellidos turcos y marroquíes recibieron más controles en la ayuda para guardería, pero sin discriminación formal",
-      "summary": "Un informe encargado por el secretario de Estado de Finanzas de los Países Bajos analizó 1.400 expedientes y concluyó que no hay indicios de discriminación directa contra familias de origen turco o marroquí en la asignación de la ayuda para guardería (kinderopvangtoeslag). Sin embargo, este grupo sí fue sometido con mayor frecuencia a controles adicionales por parte del Servicio de Subsidios (Dienst Toeslagen), algo que el propio secretario califica de 'indeseable'. Entre las posibles causas se menciona que estas familias a menudo tienen ingresos variables por ser autónomos, o que les falta documentación complementaria de la guardería. A partir de 2029 está prevista una reforma del sistema que eliminará la dependencia de los ingresos en el cálculo del subsidio, lo que podría reducir los errores y los controles desiguales.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642736",
       "date": "2026-12-07"
     }
   ]
