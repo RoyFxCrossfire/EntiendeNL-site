@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Curazao analiza subir el salario mínimo tras recomendación del SER",
+      "summary": "El Consejo Socioeconómico (SER) de Curazao ha emitido un dictamen sobre una posible subida del salario mínimo en la isla, a petición de la ministra de Desarrollo Social, Trabajo y Bienestar. Este tipo de ajuste afecta directamente a todos los trabajadores en Curazao, incluidos los migrantes hispanohablantes empleados en sectores como el turismo, la hostelería o el comercio. Una vez que el Gobierno tome una decisión basada en ese asesoramiento, el nuevo salario mínimo sería de aplicación obligatoria para empleadores y empleados. Los migrantes con contrato de trabajo en la isla deben estar atentos a los cambios, ya que un aumento podría modificar también las condiciones de sus acuerdos laborales o renovaciones de permiso de trabajo.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/22/besluit-over-hoger-minimumloon-in-zicht-ser-brengt-advies-uit/",
+      "date": "2026-12-22"
+    },
+    {
       "title": "Países Bajos destinará 8 millones de euros a mejorar la gobernanza en Curazao, pero controlará su uso",
       "summary": "El secretario de Estado de Relaciones del Reino, Eric van der Burg, anunció que los Países Bajos están dispuestos a aportar 8 millones de euros para mejorar la administración pública en Curazao. Sin embargo, La Haya insiste en mantener el control sobre cómo se gastan esos fondos, independientemente de la confianza que tenga en las autoridades de la isla. Esta decisión refleja la relación de supervisión que ejerce el Reino sobre Curazao en materia de gobernanza. Para los migrantes y residentes en la isla, mejoras en la administración pública pueden traducirse en servicios más eficientes, incluyendo trámites de residencia, trabajo y seguridad social.",
       "category": "curacao",
@@ -231,14 +239,6 @@
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/12/08/slimme-meters-maar-hogere-rekeningen-aqualectra-noemt-zes-mogelijke-oorzaken/",
       "date": "2026-12-08"
-    },
-    {
-      "title": "Vivir en Curazao cuesta más: el alquiler y la vivienda subieron en octubre",
-      "summary": "Según datos recientes del CBS (Oficina Central de Estadística), el costo de vida en Curazao volvió a aumentar en octubre, con la vivienda como el rubro que más encareció. Este incremento afecta directamente a quienes residen o planean mudarse a la isla, ya que el gasto en alojamiento suele ser uno de los principales para migrantes recién llegados. Las personas que están evaluando instalarse en Curazao deben considerar estos aumentos al planificar su presupuesto mensual. Quienes ya viven allí pueden verse afectados por ajustes en sus contratos de alquiler o gastos de vivienda.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/07/wonen-op-curacao-flink-duurder-in-oktober/",
-      "date": "2026-12-07"
     }
   ]
 }
