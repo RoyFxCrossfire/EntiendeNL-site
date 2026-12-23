@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "title": "Curazao sube el impuesto de entrada a 80 dólares por viajero desde el 1 de abril",
+      "summary": "El ministro de Finanzas de Curazao, Charles Cooper, ha presentado los puntos principales del nuevo Entry Tax que entrará en vigor el 1 de abril. El impuesto se fija en 80 dólares por viajero, una cifra más alta que la propuesta anteriormente. Esta medida afecta a todas las personas que lleguen a la isla, incluidos migrantes y residentes que viajan al exterior y regresan. Quienes planeen mudarse a Curazao o realicen viajes frecuentes deben tener en cuenta este costo adicional al planificar su llegada.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/23/entrytax-nog-hoger-80-dollar-per-reiziger/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Negociaciones salariales en Países Bajos: empleadores quieren poner menos énfasis en el salario en 2027",
+      "summary": "Las principales organizaciones de empleadores de los Países Bajos (MKB-Nederland, VNO-NCW y AWVN) anuncian que en las próximas negociaciones de convenios colectivos (cao) el aumento salarial no será la prioridad central, sino la inversión en formación y la sostenibilidad de las empresas. Por su parte, el sindicato FNV ha fijado una demanda salarial media del 5,5% para 2027, algo menos que el 6% exigido este año, aunque advierte que la inflación sigue afectando el poder adquisitivo de los trabajadores. Entre los convenios que se renovarán está el de la construcción, cuyo acuerdo actual vence en marzo de 2027. Esto afecta directamente a trabajadores migrantes empleados en sectores con cao, ya que las condiciones pactadas determinan salarios, horas y beneficios laborales. Se espera que las negociaciones sean más personalizadas por sector, lo que puede resultar en acuerdos distintos según la empresa o industria.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2645006",
+      "date": "2026-12-23"
+    },
+    {
       "title": "Curazao analiza subir el salario mínimo tras recomendación del SER",
       "summary": "El Consejo Socioeconómico (SER) de Curazao ha emitido un dictamen sobre una posible subida del salario mínimo en la isla, a petición de la ministra de Desarrollo Social, Trabajo y Bienestar. Este tipo de ajuste afecta directamente a todos los trabajadores en Curazao, incluidos los migrantes hispanohablantes empleados en sectores como el turismo, la hostelería o el comercio. Una vez que el Gobierno tome una decisión basada en ese asesoramiento, el nuevo salario mínimo sería de aplicación obligatoria para empleadores y empleados. Los migrantes con contrato de trabajo en la isla deben estar atentos a los cambios, ya que un aumento podría modificar también las condiciones de sus acuerdos laborales o renovaciones de permiso de trabajo.",
       "category": "curacao",
@@ -223,22 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2642964",
       "date": "2026-12-09"
-    },
-    {
-      "title": "Países Bajos: trabajadores migrantes entre los miles de personas sin hogar",
-      "summary": "El número de personas sin hogar en los Países Bajos es mucho mayor de lo que se pensaba: entre 77.000 y 86.000, casi el doble de la cifra oficial anterior. Entre las causas del aumento se menciona explícitamente la situación de trabajadores migrantes que quedan en la calle cuando su empleador deja de proporcionarles alojamiento. El gobierno reconoce el problema pero no ha comprometido grandes recursos adicionales por el momento, más allá de 5 millones de euros para habilitar espacios temporales este invierno. El objetivo de erradicar el sinhogarismo en 2030, prometido en 2022, ha sido abandonado por considerarse inalcanzable. Los migrantes que dependen de su empleador para tener vivienda deben tener en cuenta este riesgo, especialmente si trabajan a través de agencias de trabajo temporal.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2643033",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Aqualectra explica por qué las facturas pueden subir tras instalar medidores inteligentes",
-      "summary": "La empresa de servicios públicos Aqualectra, que suministra agua y electricidad en Curazao, ha señalado seis posibles razones por las que algunos clientes registran facturas más altas después de la instalación de medidores inteligentes. Según la compañía, los nuevos aparatos miden el consumo de forma más precisa, lo que puede revelar un uso real mayor al que se facturaba antes. Para los migrantes y residentes en la isla, esto puede suponer un aumento inesperado en sus gastos mensuales fijos. Se recomienda revisar el consumo habitual de agua y electricidad en el hogar para identificar posibles fuentes de gasto elevado.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/08/slimme-meters-maar-hogere-rekeningen-aqualectra-noemt-zes-mogelijke-oorzaken/",
-      "date": "2026-12-08"
     }
   ]
 }
