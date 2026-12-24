@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Tribunales holandeses dividen opiniones sobre multas al IND por retrasos en solicitudes de asilo",
+      "summary": "Un tribunal de Haarlem ha fallado que el IND no está obligado a pagar multas por mora (dwangsommen) a dos solicitantes de asilo cuyas solicitudes no fueron resueltas a tiempo, contradiciendo una resolución previa del tribunal de Ámsterdam. Las multas por retraso fueron eliminadas de la Ley de Extranjería a mediados de octubre, tras costar al IND casi 100 millones de euros solo en el primer semestre del año, debido a los enormes atrasos acumulados. El tribunal de Haarlem considera que los solicitantes siguen teniendo protección jurídica suficiente, ya que un juez puede fijar al IND un plazo razonable para resolver. Ante sentencias contradictorias, el Ministerio de Asilo y Migración ha pedido que el Consejo de Estado, máximo tribunal administrativo del país, dicte una resolución definitiva. Este debate es relevante para migrantes que esperan una decisión sobre su situación legal, ya que afecta los mecanismos disponibles para presionar al IND a resolver sus casos.",
+      "category": "nederland",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2645237",
+      "date": "2026-12-24"
+    },
+    {
       "title": "Curazao sube el impuesto de entrada a 80 dólares por viajero desde el 1 de abril",
       "summary": "El ministro de Finanzas de Curazao, Charles Cooper, ha presentado los puntos principales del nuevo Entry Tax que entrará en vigor el 1 de abril. El impuesto se fija en 80 dólares por viajero, una cifra más alta que la propuesta anteriormente. Esta medida afecta a todas las personas que lleguen a la isla, incluidos migrantes y residentes que viajan al exterior y regresan. Quienes planeen mudarse a Curazao o realicen viajes frecuentes deben tener en cuenta este costo adicional al planificar su llegada.",
       "category": "curacao",
@@ -231,14 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2643177",
       "date": "2026-12-10"
-    },
-    {
-      "title": "El UWV advierte que la IA ya reduce empleo en atención al cliente, finanzas y marketing en Países Bajos",
-      "summary": "El UWV, organismo oficial holandés de empleo y prestaciones, publicó su primer estudio sobre el impacto real de la inteligencia artificial en el mercado laboral neerlandés. Los sectores más afectados son atención al cliente, departamentos financieros, publicidad y marketing, así como profesiones creativas como fotografía, traducción y escritura. En estas áreas se registra un aumento en las solicitudes de prestación por desempleo o una caída en los encargos de trabajo, lo que afecta también a trabajadores autónomos (zzp'ers). El estudio señala que, aunque hay menos trabajo en esos ámbitos, en muchos otros sectores el impacto de la IA es menor de lo que se suele afirmar. Para migrantes que trabajan o buscan empleo en estos sectores en los Países Bajos, es importante conocer estas tendencias al planificar su trayectoria profesional.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2642964",
-      "date": "2026-12-09"
     }
   ]
 }
