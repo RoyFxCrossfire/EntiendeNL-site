@@ -10,9 +10,9 @@
   --sage-bg:#E7ECF6;
   --mustard:#AE1C28;
   --line:rgba(33,70,139,0.16);
-  --font-display:'Fraunces',Georgia,serif;
-  --font-body:'IBM Plex Sans',Arial,sans-serif;
-  --font-mono:'IBM Plex Mono',monospace;
+  --font-display:'Atkinson Hyperlegible Next',Verdana,sans-serif;
+  --font-body:'Atkinson Hyperlegible Next',Verdana,sans-serif;
+  --font-mono:'Atkinson Hyperlegible Next',Verdana,sans-serif;
   --maxw:1080px;
 }
 
@@ -64,12 +64,11 @@ header.site{
 .hero{padding:64px 0 40px;}
 .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
 .eyebrow{
-  font-family:var(--font-mono);font-size:12px;letter-spacing:0.08em;
-  text-transform:uppercase;color:var(--stamp);margin:0 0 14px;
+  font-size:16px;font-weight:600;color:var(--stamp);margin:0 0 12px;
 }
 h1{
-  font-family:var(--font-display);font-weight:600;font-size:44px;
-  line-height:1.1;margin:0 0 20px;color:var(--navy-deep);letter-spacing:-0.01em;
+  font-family:var(--font-display);font-weight:700;font-size:44px;
+  line-height:1.12;margin:0 0 20px;color:var(--navy-deep);letter-spacing:-0.01em;
 }
 .lede{font-size:18px;color:var(--ink-soft);margin:0 0 28px;max-width:46ch;}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
@@ -89,8 +88,8 @@ h1{
 }
 .envelope .stamp{
   position:absolute;top:-14px;right:22px;background:var(--stamp);color:#fff;
-  font-family:var(--font-mono);font-size:11px;padding:5px 10px;border-radius:2px;
-  letter-spacing:0.04em;transform:rotate(3deg);
+  font-size:13px;font-weight:600;padding:5px 10px;border-radius:2px;
+  transform:rotate(3deg);
 }
 .envelope .line{height:11px;background:var(--line);border-radius:2px;margin-bottom:10px;}
 .envelope .line.w80{width:80%;}
@@ -107,7 +106,7 @@ h1{
 /* Sections */
 section{padding:52px 0;}
 section.alt{background:var(--paper-raised);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
-h2{font-family:var(--font-display);font-size:30px;font-weight:600;color:var(--navy-deep);margin:0 0 8px;}
+h2{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--navy-deep);margin:0 0 8px;}
 .section-sub{color:var(--ink-soft);margin:0 0 32px;max-width:60ch;}
 
 /* Cards */
@@ -123,15 +122,14 @@ h2{font-family:var(--font-display);font-size:30px;font-weight:600;color:var(--na
 
 /* News */
 .tag{
-  display:inline-block;font-family:var(--font-mono);font-size:11px;
-  text-transform:uppercase;letter-spacing:0.05em;padding:3px 8px;border-radius:2px;
+  display:inline-block;font-size:13px;font-weight:500;padding:3px 9px;border-radius:2px;
   background:var(--sage-bg);color:var(--sage);margin-bottom:10px;
 }
 .tag.stamped{background:#F4DCD2;color:var(--stamp);}
-.news-meta{font-family:var(--font-mono);font-size:12px;color:var(--ink-soft);margin-top:10px;}
+.news-meta{font-size:13px;color:var(--ink-soft);margin-top:10px;}
 .filterbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px;}
 .filterbtn{
-  font-family:var(--font-mono);font-size:12px;padding:7px 14px;border-radius:20px;
+  font-family:var(--font-body);font-size:14px;padding:7px 14px;border-radius:20px;
   border:1px solid var(--line);background:var(--paper);color:var(--ink-soft);cursor:pointer;
 }
 .filterbtn.active{background:var(--navy);color:#fff;border-color:var(--navy);}
@@ -153,7 +151,7 @@ h2{font-family:var(--font-display);font-size:30px;font-weight:600;color:var(--na
 /* Pricing */
 .price-card{position:relative;}
 .price-card.premium{border:2px solid var(--navy);}
-.price-tier{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:0.06em;color:var(--stamp);}
+.price-tier{font-size:17px;font-weight:600;color:var(--stamp);}
 .price-amount{font-family:var(--font-display);font-size:34px;color:var(--navy-deep);margin:6px 0 14px;}
 .price-amount span{font-size:15px;font-weight:400;color:var(--ink-soft);}
 .price-card ul{padding-left:18px;margin:0 0 20px;color:var(--ink-soft);font-size:14.5px;}
@@ -186,8 +184,8 @@ footer{border-top:1px solid var(--line);padding:36px 0;margin-top:20px;}
 .hero-photo img{width:100%;height:auto;aspect-ratio:9/10;object-fit:cover;border-radius:4px;}
 .hero-photo .stamp{
   position:absolute;top:-12px;right:20px;background:var(--stamp);color:#fff;
-  font-family:var(--font-mono);font-size:11px;padding:5px 10px;border-radius:2px;
-  letter-spacing:0.04em;transform:rotate(3deg);
+  font-size:13px;font-weight:600;padding:5px 10px;border-radius:2px;
+  transform:rotate(3deg);
 }
 .hero-photo .sticky{position:absolute;margin:0;left:-14px;bottom:66px;}
 .hero-photo .sticky.right{left:auto;right:-10px;bottom:18px;}
