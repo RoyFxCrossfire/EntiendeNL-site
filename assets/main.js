@@ -1,3 +1,28 @@
+// Decoración de Navidad: se apaga sola el 1 de enero de 2027.
+// index.html y precios.html repiten esta fecha en su <head> para elegir la foto.
+var NAVIDAD_HASTA = new Date(2027, 0, 1);
+
+document.addEventListener('DOMContentLoaded', function () {
+if (new Date() >= NAVIDAD_HASTA) return;
+var header = document.querySelector('header.site');
+if (!header) return;
+document.documentElement.classList.add('navidad');
+var colors = ['#AE1C28', '#E0A526', '#2E7D4F', '#21468B'];
+var i = 0;
+var bulbs = '';
+var wire = 'M0 4';
+for (var x = 0; x < 2560; x += 80) {
+wire += ' Q' + (x + 40) + ' 20 ' + (x + 80) + ' 4';
+[[x + 20, 15], [x + 60, 15]].forEach(function (p) {
+bulbs += '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="5" fill="' + colors[i++ % 4] + '"/>';
+});
+}
+header.insertAdjacentHTML('afterend',
+'<div class="xmas-greeting">🎄 Feliz Navidad y próspero 2027 de parte de EntiendeNL</div>' +
+'<svg class="xmas-lights" viewBox="0 0 2560 30" preserveAspectRatio="xMidYMin slice" aria-hidden="true">' +
+'<path d="' + wire + '" fill="none" stroke="#15305F" stroke-width="1.5"/>' + bulbs + '</svg>');
+});
+
 document.addEventListener('DOMContentLoaded', function () {
 var toggle = document.querySelector('.menutoggle');
 var links = document.querySelector('.navlinks');

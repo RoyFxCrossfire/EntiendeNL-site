@@ -16,6 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script>/* Navidad: se apaga sola el 1 de enero de 2027 */
+if (new Date() < new Date(2027, 0, 1)) document.documentElement.classList.add('navidad');</script>
 </head>
 <body>
 
@@ -46,15 +48,12 @@
         <a class="btn btn-ghost" href="noticias.html">Ver noticias</a>
       </div>
     </div>
-    <div class="envelope">
+    <div class="hero-photo">
+      <img class="solo-navidad" src="https://images.unsplash.com/photo-1672710251996-3cd5bdd4af29?auto=format&amp;fit=crop&amp;w=900&amp;h=1000&amp;q=75&amp;crop=faces" width="900" height="1000" alt="Familia sonriente junto al árbol de Navidad" loading="lazy">
+      <img class="sin-navidad" src="https://images.unsplash.com/photo-1758523419091-b48deb56d7b9?auto=format&amp;fit=crop&amp;w=900&amp;h=1000&amp;q=75&amp;crop=faces" width="900" height="1000" alt="Pareja contenta leyendo una carta en la cocina" loading="lazy">
       <span class="stamp">GEMEENTE</span>
-      <div class="line w90"></div>
-      <div class="line w80"></div>
       <div class="sticky">💬 Esto es tu declaración de impuestos anual</div>
-      <div class="line w60"></div>
-      <div class="line w90"></div>
       <div class="sticky right">📌 Fecha límite: 1 de mayo</div>
-      <div class="line w40"></div>
     </div>
   </div>
 </section>
@@ -73,15 +72,18 @@
     <h2>Cómo funciona el bot</h2>
     <p class="section-sub">Tres pasos, sin complicaciones.</p>
     <div class="grid3">
-      <div class="card">
+      <div class="card card-photo">
+        <img src="https://images.unsplash.com/photo-1758523418853-472edc00ab63?auto=format&amp;fit=crop&amp;w=700&amp;h=460&amp;q=75&amp;crop=faces" width="700" height="460" alt="Hombre leyendo una carta con cara de duda" loading="lazy">
         <h3>1. Envía una foto</h3>
         <p>Fotografía o reenvía el documento que recibiste — de Hacienda, tu ayuntamiento, tu seguro médico, lo que sea.</p>
       </div>
-      <div class="card">
+      <div class="card card-photo">
+        <img src="https://images.unsplash.com/photo-1732503524390-f9ff343e65c6?auto=format&amp;fit=crop&amp;w=700&amp;h=460&amp;q=75&amp;crop=faces" width="700" height="460" alt="Mujer sonriendo mientras mira su teléfono" loading="lazy">
         <h3>2. Recibe la explicación</h3>
         <p>El bot te explica en español qué dice el documento, qué te están pidiendo y qué plazos tienes.</p>
       </div>
-      <div class="card">
+      <div class="card card-photo">
+        <img src="https://images.unsplash.com/photo-1758523419018-b3a112f7f770?auto=format&amp;fit=crop&amp;w=700&amp;h=460&amp;q=75&amp;crop=faces" width="700" height="460" alt="Hombre sonriendo con la carta en la mano" loading="lazy">
         <h3>3. Actúa con confianza</h3>
         <p>Sabes exactamente qué hacer a continuación, sin depender de traducir palabra por palabra.</p>
       </div>

@@ -15,6 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
+<script>/* Navidad: se apaga sola el 1 de enero de 2027 */
+if (new Date() < new Date(2027, 0, 1)) document.documentElement.classList.add('navidad');</script>
 </head>
 <body>
 
@@ -34,10 +36,14 @@
   </nav>
 </header>
 
-<div class="wrap pagehead">
+<div class="wrap pagehead pagehead-photo">
+  <div>
   <p class="eyebrow">Sin suscripción</p>
   <h1>EntiendeNL es gratis</h1>
   <p class="lede">Envía tu carta por Telegram y recibe la explicación en español. No necesitas tarjeta ni pagar nada.</p>
+  </div>
+  <img class="solo-navidad" src="https://images.unsplash.com/photo-1671923856673-8355dc4a636a?auto=format&amp;fit=crop&amp;w=900&amp;h=560&amp;q=75&amp;crop=faces" width="900" height="560" alt="Padres besando a su bebé delante del árbol de Navidad" loading="lazy">
+  <img class="sin-navidad" src="https://images.unsplash.com/photo-1732503524390-f9ff343e65c6?auto=format&amp;fit=crop&amp;w=900&amp;h=560&amp;q=75&amp;crop=faces" width="900" height="560" alt="Mujer sonriendo mientras mira su teléfono" loading="lazy">
 </div>
 
 <section>
