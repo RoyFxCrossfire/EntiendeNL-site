@@ -170,6 +170,12 @@ form.contact input,form.contact textarea{
 }
 form.contact textarea{min-height:120px;resize:vertical;}
 
+.form-status{margin:0;font-weight:500;}
+.form-status:empty{display:none;}
+.form-status.ok{color:#1F6B3F;}
+.form-status.error{color:var(--stamp);}
+.btn:disabled{opacity:.6;cursor:default;}
+
 /* Footer */
 footer{border-top:1px solid var(--line);padding:36px 0;margin-top:20px;}
 .footgrid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;}

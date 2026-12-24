@@ -42,7 +42,11 @@
 
 <section>
   <div class="wrap">
-    <form class="contact" action="mailto:info@entiendenl.com" method="post" enctype="text/plain">
+    <form class="contact" id="contact-form" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="WEB3FORMS_KEY">
+      <input type="hidden" name="subject" value="Nuevo mensaje desde entiendenl.com">
+      <input type="hidden" name="from_name" value="Web de EntiendeNL">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
       <div>
         <label for="name">Nombre</label><br>
         <input id="name" name="name" type="text" required style="width:100%;">
@@ -56,6 +60,8 @@
         <textarea id="message" name="message" required style="width:100%;"></textarea>
       </div>
       <button class="btn btn-primary" type="submit" style="align-self:flex-start;">Enviar mensaje</button>
+      <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+      <p class="footnote" style="margin:0;">Usamos tu nombre y tu correo solo para responderte. Más información en <a href="privacidad.html">privacidad</a>.</p>
     </form>
     <p class="footnote" style="margin-top:20px;">¿Quieres que te expliquemos una carta? Mándasela al bot en <a href="https://t.me/EntiendeNL_bot" target="_blank" rel="noopener">Telegram</a>.</p>
   </div>
@@ -78,5 +84,36 @@
 </footer>
 
 <script src="assets/main.js"></script>
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('contact-status');
+  var button = form.querySelector('button[type=submit]');
+  function show(text, ok) {
+    status.textContent = text;
+    status.className = 'form-status ' + (ok ? 'ok' : 'error');
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    button.disabled = true;
+    button.textContent = 'Enviando...';
+    status.textContent = '';
+    fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d.success) throw new Error(d.message);
+        form.reset();
+        show('¡Gracias! Recibimos tu mensaje y te respondemos por correo.', true);
+      })
+      .catch(function () {
+        show('No se pudo enviar el mensaje. Inténtalo otra vez en un momento.', false);
+      })
+      .then(function () {
+        button.disabled = false;
+        button.textContent = 'Enviar mensaje';
+      });
+  });
+})();
+</script>
 </body>
 </html>
