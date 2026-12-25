@@ -217,6 +217,9 @@ footer{border-top:1px solid var(--line);padding:36px 0;margin-top:20px;}
 }
 @media (prefers-reduced-motion:reduce){.xmas-lights circle{animation:none;}}
 
+.social{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:20px;font-size:14px;}
+.social span{font-weight:600;color:var(--navy-deep);}
+
 /* Responsive */
 @media (max-width:820px){
   .hero-grid{grid-template-columns:1fr;}
