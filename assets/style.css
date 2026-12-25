@@ -81,6 +81,8 @@ h1{
 .btn-ghost{border-color:var(--navy);color:var(--navy);}
 .btn-ghost:hover{background:var(--navy);color:#fff;}
 
+.hero-note{margin:16px 0 0;font-size:15px;color:var(--ink-soft);}
+
 /* Envelope signature graphic */
 .envelope{
   position:relative;background:var(--paper-raised);border:1px solid var(--line);
@@ -141,7 +143,7 @@ h2{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--na
 #news-empty{display:none;color:var(--ink-soft);padding:24px 0;}
 
 /* Guides */
-.guide-card{display:flex;gap:16px;align-items:flex-start;}
+.guide-card{scroll-margin-top:96px;display:flex;gap:16px;align-items:flex-start;}
 .guide-num{
   font-family:var(--font-mono);font-size:13px;color:var(--stamp);
   border:1px solid var(--stamp);border-radius:50%;width:30px;height:30px;

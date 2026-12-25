@@ -1,5 +1,5 @@
 // Decoración de Navidad: se apaga sola el 1 de enero de 2027.
-// index.html y precios.html repiten esta fecha en su <head> para elegir la foto.
+// index.html y gratis.html repiten esta fecha en su <head> para elegir la foto.
 var NAVIDAD_HASTA = new Date(2027, 0, 1);
 
 document.addEventListener('DOMContentLoaded', function () {

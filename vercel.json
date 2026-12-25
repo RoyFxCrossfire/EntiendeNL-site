@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/precios.html", "destination": "/gratis.html", "permanent": true }
+  ]
+}

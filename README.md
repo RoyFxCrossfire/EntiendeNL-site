@@ -1,7 +1,7 @@
 # EntiendeNL — sitio web
 
 ## Estructura
-- `index.html`, `noticias.html`, `guias.html`, `precios.html`, `sobre.html`, `contacto.html`, `privacidad.html`
+- `index.html`, `noticias.html`, `guias.html`, `gratis.html`, `sobre.html`, `contacto.html`, `privacidad.html`
 - `assets/style.css`, `assets/main.js` — estilos y lógica compartidos
 - `assets/news_data.json` — datos de noticias que consume `noticias.html` e `index.html`
 - `news_automation/fetch_news.py` — script que genera `news_data.json`
