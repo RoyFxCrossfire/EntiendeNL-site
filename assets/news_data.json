@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "title": "Curazao queda exento temporalmente de nuevas reglas para emisión de pasaportes neerlandeses",
+      "summary": "Los Países Bajos han decidido que Aruba, Curazao y Sint Maarten no estarán obligados, por ahora, a aplicar las nuevas normas que exigen una Declaración de Conducta (VOG) para los empleados que participan en la emisión de pasaportes neerlandeses. Esta exención es temporal y aplica de forma diferenciada respecto al territorio europeo de los Países Bajos. Para los residentes en Curazao que tramiten o renueven su pasaporte neerlandés, el proceso de emisión local se mantiene sin cambios inmediatos. Es recomendable estar atentos a posibles actualizaciones, ya que la exención podría revisarse en el futuro.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/24/aruba-curacao-en-sint-maarten-uitgezonderd-van-nieuwe-paspoortregels/",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Tribunal obliga a Países Bajos a ayudar a niño gazatí a llegar para recibir atención médica",
+      "summary": "El Tribunal de Apelaciones de La Haya ordenó al Estado neerlandés que preste asistencia consular para que el niño Ghaith, de 6 años, pueda salir de Gaza y llegar a los Países Bajos, donde tiene pendiente una operación de corazón. El fallo se basa en que el IND ya le había concedido un permiso de residencia temporal por razones médicas, por lo que el único paso pendiente era ayudarle a salir del territorio. Este caso forma parte de un proceso más amplio en el que 111 palestinos con permisos de residencia provisionales en Países Bajos buscan que el Estado les ayude a evacuar Gaza; sobre los otros 110 casos se resolverá el 19 de enero. El Ministerio de Asuntos Exteriores informó que ya se han iniciado los trámites a través de las embajadas en la región. El tribunal aclaró que esta decisión no prejuzga el resultado de los demás casos.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2645154",
+      "date": "2026-12-25"
+    },
+    {
       "title": "Tribunales holandeses dividen opiniones sobre multas al IND por retrasos en solicitudes de asilo",
       "summary": "Un tribunal de Haarlem ha fallado que el IND no está obligado a pagar multas por mora (dwangsommen) a dos solicitantes de asilo cuyas solicitudes no fueron resueltas a tiempo, contradiciendo una resolución previa del tribunal de Ámsterdam. Las multas por retraso fueron eliminadas de la Ley de Extranjería a mediados de octubre, tras costar al IND casi 100 millones de euros solo en el primer semestre del año, debido a los enormes atrasos acumulados. El tribunal de Haarlem considera que los solicitantes siguen teniendo protección jurídica suficiente, ya que un juez puede fijar al IND un plazo razonable para resolver. Ante sentencias contradictorias, el Ministerio de Asilo y Migración ha pedido que el Consejo de Estado, máximo tribunal administrativo del país, dicte una resolución definitiva. Este debate es relevante para migrantes que esperan una decisión sobre su situación legal, ya que afecta los mecanismos disponibles para presionar al IND a resolver sus casos.",
       "category": "nederland",
@@ -222,22 +238,6 @@
       "category": "curacao",
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/12/10/opinie-de-stille-crisis-achter-de-groeicijfers/",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "La Comisión Europea actualiza las directrices de protección temporal para desplazados de Ucrania",
-      "summary": "La Comisión Europea ha adoptado nuevas directrices revisadas para ayudar a los países miembros, incluidos los Países Bajos, a gestionar la protección temporal de personas desplazadas por la guerra en Ucrania. Estas orientaciones buscan armonizar la forma en que cada Estado aplica esta figura de protección, lo que puede influir en los derechos y condiciones que reciben los ucranianos residentes en los Países Bajos. Las personas bajo protección temporal tienen acceso a permisos de residencia, mercado laboral y servicios sociales, por lo que cualquier cambio en las directrices puede afectar directamente su situación. Se recomienda a quienes se encuentren en esta situación estar atentos a las actualizaciones que el IND y las autoridades neerlandesas comuniquen a partir de estas nuevas orientaciones.",
-      "category": "europa",
-      "source": "Europa.eu",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Ton Heerts, nuevo candidato a Defensor del Pueblo de los Países Bajos",
-      "summary": "Ton Heerts, actual alcalde de Apeldoorn, ha sido propuesto para convertirse en el nuevo Nationale ombudsman (Defensor del Pueblo) de los Países Bajos, pendiente de la aprobación formal del Parlamento. Esta institución es relevante para los migrantes porque ayuda a ciudadanos y residentes que tienen problemas en sus trámites con organismos gubernamentales, como la administración tributaria (Belastingdienst), el UWV o distintos ministerios. Cualquier persona que resida legalmente en los Países Bajos puede presentar quejas ante esta oficina si siente que una institución pública no ha actuado correctamente. Se espera que Heerts asuma el cargo en la primavera de 2025.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2643177",
       "date": "2026-12-10"
     }
   ]
