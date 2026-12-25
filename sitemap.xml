@@ -133,4 +133,22 @@
     <priority>0.6</priority>
   </url>
 
+  <url>
+    <loc>https://entiendenl.com/guias/bsn.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://entiendenl.com/guias/inscripcion-gemeente.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://entiendenl.com/guias/seguro-medico.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
 </urlset>
