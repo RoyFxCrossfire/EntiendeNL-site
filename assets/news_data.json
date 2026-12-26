@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Migrantes europeos sin trabajo duermen en campamentos de tiendas en Países Bajos",
+      "summary": "Varias ciudades holandesas, especialmente Ámsterdam, registran un aumento de campamentos improvisados donde viven personas sin hogar, entre ellas migrantes de Europa del Este que llegaron a trabajar pero no lo lograron. Quienes no han trabajado ni residido formalmente en Ámsterdam no tienen derecho a acceder a los albergues municipales, salvo cuando la temperatura baja de cero grados. Los trabajadores sociales los visitan a diario y solo pueden ayudarles en casos de emergencia médica o si desean regresar a su país de origen. Las autoridades locales señalan que levantar un campamento puede tardar entre tres y cuatro semanas porque una tienda se considera legalmente una vivienda. La situación refleja una brecha importante en la red de protección social para migrantes que no han acumulado derechos en el país.",
+      "category": "nederland",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2645371",
+      "date": "2026-12-26"
+    },
+    {
       "title": "Curazao queda exento temporalmente de nuevas reglas para emisión de pasaportes neerlandeses",
       "summary": "Los Países Bajos han decidido que Aruba, Curazao y Sint Maarten no estarán obligados, por ahora, a aplicar las nuevas normas que exigen una Declaración de Conducta (VOG) para los empleados que participan en la emisión de pasaportes neerlandeses. Esta exención es temporal y aplica de forma diferenciada respecto al territorio europeo de los Países Bajos. Para los residentes en Curazao que tramiten o renueven su pasaporte neerlandés, el proceso de emisión local se mantiene sin cambios inmediatos. Es recomendable estar atentos a posibles actualizaciones, ya que la exención podría revisarse en el futuro.",
       "category": "curacao",
@@ -230,14 +238,6 @@
       "category": "curacao",
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/12/10/cyberaanval-fun-miles-maakt-persoonsgegevens-buit/",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Una encuesta social revela problemas ocultos tras el crecimiento económico de Curazao",
-      "summary": "A pesar de que la economía de Curazao muestra cifras de crecimiento positivas y el turismo sigue en auge, la más reciente Enkuesta Sosial 2025 señala que la situación real de la población no refleja ese optimismo. Para los migrantes y residentes en la isla, esto puede significar que las condiciones de vida, el empleo y los servicios sociales no mejoran al mismo ritmo que los indicadores económicos. Quienes planean mudarse a Curazao o ya viven allí deben tener en cuenta que el contexto social puede ser más complejo de lo que sugieren las estadísticas oficiales.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/10/opinie-de-stille-crisis-achter-de-groeicijfers/",
       "date": "2026-12-10"
     }
   ]
