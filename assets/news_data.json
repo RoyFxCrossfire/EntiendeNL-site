@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "title": "Cambios en Países Bajos desde 2027 que afectan a trabajadores migrantes y residentes",
+      "summary": "Desde enero de 2027 entran en vigor varias medidas relevantes para migrantes en los Países Bajos. El sistema de registro obligatorio para agencias de trabajo temporal (uitzendbureaus) comienza su implantación, aunque la inspección laboral no empezará a sancionar hasta 2028; solo las agencias con habilitación oficial podrán ceder personal. El beneficio fiscal para expatriados (30%-regeling) se reduce al 27% del salario bruto exento de impuestos, y el umbral salarial mínimo para acceder a él sube a 50.436 euros anuales. Los trabajadores autónomos (zzp'ers) que cobren 39 euros por hora o menos tendrán más facilidad para reclamar judicialmente que son empleados en la práctica, con derecho a protección por enfermedad y despido. Los alquileres en el sector libre podrán subir hasta un 4,1%, y los de la vivienda social hasta un 3,7% (a partir de julio), lo que afecta directamente al presupuesto de quienes arriendan. Además, los salarios mínimos para jóvenes de 16 a 20 años aumentan, acercándose al salario mínimo general.",
+      "category": "regulacion",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2645452",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Cambios en Países Bajos desde 2027 que afectan a trabajadores migrantes y residentes",
+      "summary": "Desde el 1 de enero de 2027 entran en vigor varias medidas relevantes para migrantes en los Países Bajos. El sistema de certificación obligatoria para agencias de trabajo temporal (uitzendbureaus) comienza su implementación, aunque la inspección laboral no empezará a sancionar hasta 2028; a partir de entonces, solo podrán operar las agencias con autorización oficial. El beneficio fiscal para expatriados (30%-regeling) se reduce al 27% del salario bruto, y el umbral salarial mínimo para acceder a él sube a 50.436 euros anuales al año. Los salarios mínimos para jóvenes de 16 a 20 años suben, acercándose más al salario mínimo general. En materia de vivienda, los alquileres en el sector libre podrán subir hasta un 4,1%, los de renta media hasta un 5,2%, y los de vivienda social hasta un 3,7% (estos últimos a partir del 1 de julio).",
+      "category": "nederland",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2645452",
+      "date": "2026-12-27"
+    },
+    {
       "title": "Migrantes europeos sin trabajo duermen en campamentos de tiendas en Países Bajos",
       "summary": "Varias ciudades holandesas, especialmente Ámsterdam, registran un aumento de campamentos improvisados donde viven personas sin hogar, entre ellas migrantes de Europa del Este que llegaron a trabajar pero no lo lograron. Quienes no han trabajado ni residido formalmente en Ámsterdam no tienen derecho a acceder a los albergues municipales, salvo cuando la temperatura baja de cero grados. Los trabajadores sociales los visitan a diario y solo pueden ayudarles en casos de emergencia médica o si desean regresar a su país de origen. Las autoridades locales señalan que levantar un campamento puede tardar entre tres y cuatro semanas porque una tienda se considera legalmente una vivienda. La situación refleja una brecha importante en la red de protección social para migrantes que no han acumulado derechos en el país.",
       "category": "nederland",
@@ -223,22 +239,6 @@
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2643374",
       "date": "2026-12-11"
-    },
-    {
-      "title": "Nuevo convenio colectivo en el transporte regional neerlandés incluye aumento salarial del 9,5%",
-      "summary": "Los miembros de los sindicatos FNV y CNV aprobaron el nuevo convenio colectivo (cao) para el transporte regional en los Países Bajos. El acuerdo tiene vigencia retroactiva desde el 1 de julio de 2026 hasta el 30 de junio de 2028, y contempla un aumento salarial del 9,5% en ese período. El convenio aplica a más de 13.000 trabajadores, principalmente conductores de autobús de empresas como Arriva, EBS y Transdev. Con esta aprobación, quedan descartadas nuevas huelgas o acciones de protesta en el sector. Los conductores de autobús en Ámsterdam y La Haya están cubiertos por un convenio distinto.",
-      "category": "nederland",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2643369",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Ciberataque a Fun Miles expone datos personales de clientes en Curazao y Bonaire",
-      "summary": "Un ataque cibernético contra Intersolve, proveedor neerlandés del programa de lealtad Fun Miles en Curazao y Bonaire, resultó en el robo de datos personales de sus clientes. Entre la información comprometida se encuentran nombres y direcciones de los afiliados al programa. Quienes sean miembros de Fun Miles en estas islas deben estar alertas ante posibles usos fraudulentos de sus datos. Se recomienda monitorear cuentas personales y estar atentos a comunicaciones oficiales del programa sobre medidas de protección. Este tipo de incidente puede afectar especialmente a migrantes que han compartido datos de identidad y domicilio al registrarse en servicios locales.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/10/cyberaanval-fun-miles-maakt-persoonsgegevens-buit/",
-      "date": "2026-12-10"
     }
   ]
 }
