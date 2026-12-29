@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "title": "Países Bajos investigará cómo regular los efectos negativos de la industria de juegos en línea de Curazao",
+      "summary": "El gobierno neerlandés anunció que estudiará cómo mitigar los impactos negativos del sector de juegos de azar en línea que opera desde Curazao. El secretario de Estado para Relaciones del Reino, Eric van der Burg, iniciará conversaciones al respecto a principios de 2027. Esta industria es una fuente importante de empleo e ingresos en la isla, por lo que posibles cambios regulatorios podrían afectar a residentes y trabajadores del sector. Quienes viven o trabajan en Curazao vinculados a esta actividad deberían seguir de cerca el desarrollo de estas negociaciones entre los gobiernos de Curazao y los Países Bajos.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/29/nederland-onderzoekt-aanpak-negatieve-gevolgen-curacaose-gokindustrie/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Curazao endurecerá sanciones a empresas que no registren correctamente a sus accionistas",
+      "summary": "El gobierno de Curazao planea introducir castigos más severos para los directivos de empresas que no mantengan un registro adecuado de sus propietarios o accionistas. La medida busca combatir el lavado de dinero y aumentar la transparencia sobre quién controla las empresas en la isla. Esto afecta directamente a migrantes y residentes que tengan o administren un negocio en Curazao, ya que deberán asegurarse de cumplir con las obligaciones de registro. Quienes no lo hagan podrían enfrentarse a multas o sanciones más estrictas que las actuales.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/29/curacao-wil-strengere-straffen-voor-bedrijven-die-aandeelhouders-niet-registreren/",
+      "date": "2026-12-29"
+    },
+    {
       "title": "Cambios en Países Bajos desde 2027 que afectan a trabajadores migrantes y residentes",
       "summary": "Desde enero de 2027 entran en vigor varias medidas relevantes para migrantes en los Países Bajos. El sistema de registro obligatorio para agencias de trabajo temporal (uitzendbureaus) comienza su implantación, aunque la inspección laboral no empezará a sancionar hasta 2028; solo las agencias con habilitación oficial podrán ceder personal. El beneficio fiscal para expatriados (30%-regeling) se reduce al 27% del salario bruto exento de impuestos, y el umbral salarial mínimo para acceder a él sube a 50.436 euros anuales. Los trabajadores autónomos (zzp'ers) que cobren 39 euros por hora o menos tendrán más facilidad para reclamar judicialmente que son empleados en la práctica, con derecho a protección por enfermedad y despido. Los alquileres en el sector libre podrán subir hasta un 4,1%, y los de la vivienda social hasta un 3,7% (a partir de julio), lo que afecta directamente al presupuesto de quienes arriendan. Además, los salarios mínimos para jóvenes de 16 a 20 años aumentan, acercándose al salario mínimo general.",
       "category": "regulacion",
@@ -223,22 +239,6 @@
       "source": "nu.CW",
       "source_url": "https://nu.cw/2026/12/14/caribische-eilanden-halen-steeds-meer-europees-subsidiegeld-binnen/",
       "date": "2026-12-15"
-    },
-    {
-      "title": "Familia en Curazao lleva siete meses sin agua ni electricidad cerca del aeropuerto",
-      "summary": "Una familia residente en las cercanías del aeropuerto de Curazao, en la zona de The Dome, lleva siete meses sin acceso a servicios básicos como agua y electricidad. El caso fue reportado por el diario Amigoe y ha generado atención pública en la isla. Esta situación pone de relieve los problemas de acceso a servicios públicos esenciales que pueden afectar a residentes y migrantes en ciertas zonas de Curazao. Quienes vivan o planeen mudarse a la isla deben tener en cuenta que el acceso a suministros básicos puede variar según la ubicación y las circunstancias del inmueble.",
-      "category": "curacao",
-      "source": "nu.CW",
-      "source_url": "https://nu.cw/2026/12/11/gezin-bij-luchthaven-maandenlang-zonder-nutsvoorzieningen/",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Países Bajos plantea cambios en contratos de alquiler temporal que afectan a migrantes laborales",
-      "summary": "El gobierno neerlandés quiere volver a permitir contratos de alquiler temporales en ciertos casos, como edificios reconvertidos en viviendas y alojamientos para estudiantes. Actualmente, los contratos indefinidos son la norma desde que hace tres años se limitaron los temporales, debido a la inseguridad que generaban para los inquilinos. Sin embargo, se detectó que muchos propietarios están usando contratos de 'short stay' sin ninguna protección para el inquilino, y que los trabajadores migrantes, estudiantes y expats son los más perjudicados. La ministra de Vivienda también quiere limitar los contratos short stay a un máximo de treinta días. La propuesta de ley entrará en consulta pública a principios del próximo año, tras lo cual deberá ser debatida y aprobada por el Parlamento.",
-      "category": "regulacion",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2643374",
-      "date": "2026-12-11"
     }
   ]
 }
