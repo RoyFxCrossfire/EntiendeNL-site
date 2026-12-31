@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Tensiones entre EE.UU. y Cuba podrían afectar la economía de Curazao",
+      "summary": "Según un análisis del Banco Central de Curazao y Sint Maarten, el aumento de las tensiones entre Estados Unidos y Cuba representa un riesgo económico para Curazao y Sint Maarten. Una mayor presión estadounidense sobre Cuba podría reducir el flujo de turistas y comercio en la región, afectando sectores clave de los que dependen muchos trabajadores y residentes. Para los migrantes que viven y trabajan en Curazao, una desaceleración económica podría traducirse en menos oportunidades de empleo y mayor incertidumbre financiera. Se recomienda estar atentos a posibles cambios en el mercado laboral local derivados de este escenario internacional.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/31/spanningen-tussen-vs-en-cuba-vormen-risico-voor-economie-curacao-en-sint-maarten/",
+      "date": "2026-12-31"
+    },
+    {
       "title": "El Consejo Socioeconómico advierte que el salario mínimo en Curazao podría bajar en 2028",
       "summary": "El Consejo Socioeconómico (SER) de Curazao ha publicado un informe en el que recomienda al gobierno mantener el salario mínimo por hora en al menos 13 florines también en 2028. El aviso surge porque, sin una intervención del gobierno, existe el riesgo de que el salario mínimo disminuya ese año. Esta situación afecta directamente a todos los trabajadores en la isla, incluidos los migrantes hispanohablantes que dependen de ese piso salarial. El SER busca garantizar que los trabajadores no pierdan poder adquisitivo en los próximos años.",
       "category": "curacao",
@@ -230,14 +238,6 @@
       "category": "trabajo",
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2643895",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Calefacción por red de calor sube hasta un 45% en Países Bajos para 2027",
-      "summary": "Aproximadamente 700.000 hogares en los Países Bajos que dependen de redes de calor urbano (warmtenet) pagarán considerablemente más en 2027. Empresas como Eneco y Ennatuurlijk aplicarán el precio máximo legal fijado por el regulador ACM: 59,31 euros por gigajulio, lo que supone un aumento de casi el 45% en la tarifa variable. Para un hogar con consumo promedio, los costes anuales totales subirán varios cientos de euros. Los hogares conectados a estas redes no pueden elegir proveedor, por lo que están sujetos a estas subidas. El regulador ACM ha advertido que algunas familias podrían tener dificultades para asumir estos nuevos costes, y vigilará que las empresas no aprovechen la situación para obtener beneficios excesivos.",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2644048",
       "date": "2026-12-16"
     }
   ]
