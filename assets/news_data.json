@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Las reservas monetarias de Curazao y Sint Maarten caen mil millones de florines en seis meses",
+      "summary": "Las reservas oficiales de dinero de Curazao y Sint Maarten han disminuido aproximadamente mil millones de florines en medio año, según informa el Antilliaans Dagblad. Esta caída en las reservas puede tener implicaciones para la estabilidad económica de la isla y afectar a residentes y migrantes que dependen de servicios públicos y prestaciones financiadas por el gobierno. Una reducción significativa de reservas puede presionar las finanzas del gobierno de Curazao, lo que podría derivar en ajustes en servicios sociales, empleo público o condiciones laborales. Los migrantes y residentes en Curazao deben estar atentos a posibles cambios en políticas económicas o sociales que puedan surgir como consecuencia de esta situación.",
+      "category": "curacao",
+      "source": "nu.CW",
+      "source_url": "https://nu.cw/2026/12/31/geldreserves-curacao-en-sint-maarten-met-miljard-gedaald/",
+      "date": "2027-01-01"
+    },
+    {
       "title": "Tensiones entre EE.UU. y Cuba podrían afectar la economía de Curazao",
       "summary": "Según un análisis del Banco Central de Curazao y Sint Maarten, el aumento de las tensiones entre Estados Unidos y Cuba representa un riesgo económico para Curazao y Sint Maarten. Una mayor presión estadounidense sobre Cuba podría reducir el flujo de turistas y comercio en la región, afectando sectores clave de los que dependen muchos trabajadores y residentes. Para los migrantes que viven y trabajan en Curazao, una desaceleración económica podría traducirse en menos oportunidades de empleo y mayor incertidumbre financiera. Se recomienda estar atentos a posibles cambios en el mercado laboral local derivados de este escenario internacional.",
       "category": "curacao",
@@ -230,14 +238,6 @@
       "category": "europa",
       "source": "Europa.eu",
       "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "El gobierno neerlandés destina 10 millones de euros para ayudar a hogares con pobreza energética oculta",
-      "summary": "El gabinete holandés ha reservado 10 millones de euros para que los municipios identifiquen y apoyen a personas con 'pobreza energética oculta': hogares de bajos ingresos que apagan la calefacción por miedo a facturas altas y, precisamente por eso, no califican para el Fondo de Emergencia Energética. Los municipios podrán usar ese dinero para buscar proactivamente a quienes necesitan ayuda, enviar coaches energéticos a domicilio y orientar sobre otras prestaciones y subsidios disponibles. Desde el 4 de enero, el sitio web del Noodfonds Energie habilitará un botón donde cualquier persona podrá registrar su correo electrónico para que el municipio detecte si necesita asistencia, sin necesidad de hacer una solicitud formal. Esta medida es especialmente relevante para migrantes con ingresos bajos, quienes a menudo no acceden a estas ayudas por desconocimiento o por no aparecer en los registros de consumo elevado. Durante las visitas domiciliarias, los coaches también pueden ayudar a tramitar otras prestaciones y toeslagen (subsidios fiscales).",
-      "category": "trabajo",
-      "source": "NOS.nl",
-      "source_url": "https://nos.nl/l/2643895",
       "date": "2026-12-16"
     }
   ]
