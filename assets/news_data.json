@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "title": "Sindicatos holandeses negocian convenios colectivos con reglas sobre el uso de inteligencia artificial",
+      "summary": "La inteligencia artificial (IA) está eliminando o transformando empleos en sectores como atención al cliente, finanzas y publicidad en los Países Bajos, según el UWV. Los sindicatos, incluidos FNV y De Unie, están intentando incluir en los convenios colectivos (cao) acuerdos sobre cómo se debe implementar la IA y qué derechos tienen los trabajadores si pierden su puesto. Esto es relevante para trabajadores migrantes empleados en estos sectores, ya que los convenios colectivos regulan condiciones laborales, reentrenamiento profesional y planes sociales en caso de despidos. Las empresas empleadoras muestran resistencia a dar a los sindicatos voz en las decisiones sobre adopción de IA, aunque algunos acuerdos ya se han logrado, como en el puerto de Europoort. Los trabajadores afectados deben consultar su cao vigente para conocer sus derechos ante posibles cambios o pérdidas de empleo relacionados con la automatización.",
+      "category": "trabajo",
+      "source": "NOS.nl",
+      "source_url": "https://nos.nl/l/2646167",
+      "date": "2027-01-02"
+    },
+    {
       "title": "Las reservas monetarias de Curazao y Sint Maarten caen mil millones de florines en seis meses",
       "summary": "Las reservas oficiales de dinero de Curazao y Sint Maarten han disminuido aproximadamente mil millones de florines en medio año, según informa el Antilliaans Dagblad. Esta caída en las reservas puede tener implicaciones para la estabilidad económica de la isla y afectar a residentes y migrantes que dependen de servicios públicos y prestaciones financiadas por el gobierno. Una reducción significativa de reservas puede presionar las finanzas del gobierno de Curazao, lo que podría derivar en ajustes en servicios sociales, empleo público o condiciones laborales. Los migrantes y residentes en Curazao deben estar atentos a posibles cambios en políticas económicas o sociales que puedan surgir como consecuencia de esta situación.",
       "category": "curacao",
@@ -230,14 +238,6 @@
       "category": "regulacion",
       "source": "NOS.nl",
       "source_url": "https://nos.nl/l/2644155",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "La UE presenta nueva ley para mejorar las condiciones laborales en Europa",
-      "summary": "La Comisión Europea ha presentado la llamada Ley de Empleos de Calidad, una iniciativa legislativa que busca actualizar las normas laborales europeas ante los cambios del mundo del trabajo, incluyendo la inteligencia artificial y la cultura de conectividad permanente. Esta ley podría afectar las condiciones de empleo de los trabajadores migrantes hispanohablantes residentes en los Países Bajos, ya que las directivas europeas se trasladan a la legislación nacional. Aunque aún está en fase de propuesta, su aprobación implicaría cambios en áreas como contratos, derechos laborales y protección de trabajadores. Los migrantes que trabajan a través de agencias de trabajo temporal (uitzendbureaus) podrían verse especialmente beneficiados si la ley refuerza las garantías para empleos precarios o atípicos. Se recomienda estar atentos al avance de esta normativa en el Parlamento Europeo y su posterior implementación en los Países Bajos.",
-      "category": "europa",
-      "source": "Europa.eu",
-      "source_url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839",
       "date": "2026-12-16"
     }
   ]
